@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microbiology 105 Practice Questions</title>
+<meta name="claude:search" content="Interactive Microbiology 105 practice questions for lectures 10 to 22 (eukaryotic cells, fungi, protists, viruses, nutrition, nutrient uptake, growth, metabolism, fermentation, environmental factors, fields of microbiology) plus a mixed set. Students answer True/False, multiple-choice and figure questions with an optional timer and English–Arabic word help, then get a feedback report with revision pointers in Kuwaiti Arabic. Practice only, not exam questions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8ef,#121417);--ink:light-dark(#1b1f24,#eef0f2);--mute:light-dark(#56606b,#9da7b1);--line:light-dark(#e3dbc8,#2c3238);--card:light-dark(#f2ecdd,#1a1e22);--band:light-dark(#4a2d7a,#2c1a4a);--acc:#ff6a2b;--ok:light-dark(#1a7642,#58c98c);--okbg:light-dark(#e6f4ec,#13261c);--bad:light-dark(#c22e20,#ff8576);--badbg:light-dark(#fcebe8,#2c1714)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+.ar{font-family:"Noto Naskh Arabic",serif;direction:rtl;unicode-bidi:isolate}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:10px;padding:8px 18px;border:2px solid var(--ink);background:transparent;color:var(--ink)}
+button.main{background:var(--acc);border-color:var(--acc);color:#1b1006;font-weight:700}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style><style>
+.top{background:var(--band);color:#fff;padding:34px 0 30px}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:center}
+.top h1{font-size:clamp(30px,5vw,46px);line-height:1.07;margin:0 0 10px}
+.top p{margin:0 0 8px;max-width:60ch}
+.top .sub{font-size:clamp(19px,2.6vw,23px);font-weight:700;line-height:1.25;margin:0 0 12px;opacity:.95}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.meta span{background:rgba(255,255,255,.14);padding:3px 12px;border-radius:99px;font-size:15px}
+.name{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.name select{font:inherit;font-size:16px;padding:9px 12px;border-radius:10px;border:0;min-height:44px;color:#1b1f24;background:#fff}
+.name input{font:inherit;font-size:16px;padding:9px 12px;border-radius:10px;border:0;min-height:44px;width:min(320px,100%);color:#1b1f24;background:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.tabs button{border:2px solid rgba(255,255,255,.7);color:#fff;background:transparent;font-weight:700;border-radius:99px;padding:6px 16px}
+.tabs button[aria-selected=true]{background:#fff;color:var(--band);border-color:#fff}
+#tabwarn{display:none;color:#ffd9c7;font-weight:700;margin:6px 0 0}#tabwarn.on{display:block}
+#pic svg{width:100%;height:auto}
+.chip{display:inline-block;font-size:13px;font-weight:700;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-inline-end:8px;vertical-align:2px}
+.top svg{width:100%;height:auto}
+@media(max-width:640px){.top .wrap{grid-template-columns:1fr}#pic{max-width:190px;order:-1}}
+</style><style>
+#report{display:none;padding:30px 0 10px}
+#report.on{display:block}
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--card);border-radius:16px;padding:22px}
+.big{font-size:clamp(44px,9vw,72px);font-weight:700;line-height:1;color:var(--acc)}
+.score h2{margin:0 0 4px;font-size:clamp(24px,4vw,32px);line-height:1.15}
+.score p{margin:0;color:var(--mute)}
+#report h3{font-size:22px;margin:30px 0 10px;line-height:1.2}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row b{font-weight:700}
+.row .n{text-align:end;font-weight:700}
+.trk{grid-column:1/-1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.trk i{display:block;height:100%;border-radius:99px}
+.tag{display:inline-block;font-size:14px;font-weight:700;padding:1px 10px;border-radius:99px;margin-inline-start:6px}
+.t-ok{background:var(--okbg);color:var(--ok)}.t-mid{background:#fff1d6;color:#8a5200}.t-bad{background:var(--badbg);color:var(--bad)}
+.advice{grid-column:1/-1;font-size:15.5px;color:var(--mute);margin:2px 0 0}
+.advice strong{color:var(--ink)}
+.tips{padding-inline-start:20px;margin:6px 0}.tips li{margin:6px 0}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.words div{background:var(--card);border-radius:10px;padding:8px 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.miss{border-inline-start:4px solid var(--bad);background:var(--card);border-radius:0 12px 12px 0;padding:12px 16px;margin:10px 0}
+.miss p{margin:4px 0}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 6px}
+#copied{color:var(--ok);font-weight:700;align-self:center}
+</style><style>
+main{padding:10px 0 200px}
+.part{margin:34px 0 8px;padding-bottom:6px;border-bottom:3px solid var(--band);font-size:24px;line-height:1.2}
+.part small{display:block;font-size:15px;font-weight:400;color:var(--mute);margin-top:4px}
+.q{padding:18px 0;border-bottom:1px solid var(--line)}
+.q .stem{margin:0 0 10px;font-size:17.5px}
+.q .stem .no{font-weight:700;margin-inline-end:6px}
+.q .neg{background:#ffe2d4;color:#8f2b00;padding:0 4px;border-radius:4px}
+:root[data-theme=dark] .q .neg{background:#4a2414;color:#ffc4a6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .q .neg{background:#4a2414;color:#ffc4a6}}
+.opts{display:grid;gap:8px}
+.opts.tf{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px}
+.opts.mt{grid-template-columns:repeat(5,minmax(0,1fr));max-width:420px}
+.opts label{display:flex;gap:10px;align-items:flex-start;border:2px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px;cursor:pointer}
+@media(max-width:480px){.opts.mt{gap:6px}.opts.mt label{padding:9px 6px;gap:5px;justify-content:center}}
+.opts input{margin-top:5px;accent-color:var(--acc);width:18px;height:18px;flex:none}
+.opts label:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent)}
+.opts label.right{border-color:var(--ok);background:var(--okbg)}
+.opts label.wrong{border-color:var(--bad);background:var(--badbg)}
+.help{border:0;padding:4px 0;min-height:36px;color:var(--band);font-size:15px;text-decoration:underline;font-weight:700}
+:root[data-theme=dark] .help{color:#7fd0e0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .help{color:#7fd0e0}}
+.gl{display:none;margin:6px 0 0;padding:10px 14px;background:var(--card);border-radius:10px;font-size:15.5px}
+.gl.on,body.allhelp .gl{display:block}
+.gl div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:2px 0}
+.fb{display:none;margin-top:10px;padding:10px 14px;border-radius:10px;font-size:15.5px}
+.done .fb{display:block}
+.fb.good{background:var(--okbg)}.fb.no{background:var(--badbg)}
+.fb b{display:block}
+.colY{background:var(--card);border-radius:12px;padding:12px 16px;margin:14px 0 4px;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 16px}
+.colY h4{grid-column:1/-1;margin:0 0 4px;font-size:16px}
+.toggle{display:flex;gap:10px;align-items:center;margin:22px 0 0;font-size:16px}
+.toggle input{width:20px;height:20px;accent-color:var(--acc)}
+</style><style>
+.foot{position:fixed;inset-inline:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.foot .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.prog{flex:1 1 180px}
+.prog .trk{height:8px;margin-top:4px}
+.prog .trk i{background:var(--acc);width:0}
+#clock{font-weight:700;font-size:20px;font-variant-numeric:tabular-nums;display:none}
+#clock.on{display:block}#clock.low{color:var(--bad)}
+.rv{display:block;margin-top:4px;font-style:normal;font-weight:600}
+#warn{color:var(--bad);font-size:15px;flex-basis:100%;display:none}
+#warn.on{display:block}
+</style><style>
+.disc{background:#fff4d6;color:#4a3300;border-radius:14px;padding:14px 18px;margin:16px 0 4px;border-inline-start:6px solid #ffb400;max-width:760px}
+.disc p{margin:0}.disc .ar{font-size:18px;font-weight:600;line-height:1.7}.disc .en{font-size:15px;margin-top:4px}
+.fig{margin:4px 0 12px;max-width:600px}.fig svg{width:100%;height:auto;display:block}
+.score.wow{grid-template-columns:auto minmax(0,1fr) 150px;background:linear-gradient(0deg,var(--card),var(--card))}
+.kw{font-size:18px;color:var(--ink)!important;margin:4px 0 8px!important}
+.note{font-size:15.5px;color:var(--mute);margin:10px 0 0}
+.duck{width:150px;height:auto;overflow:visible}
+.duck .dk{transform-origin:80px 150px;animation:dance 1s ease-in-out infinite}
+.duck .wing{transform-origin:62px 110px;animation:flap .5s ease-in-out infinite alternate}
+.duck .f1{animation:tap .5s ease-in-out infinite alternate}.duck .f2{animation:tap .5s ease-in-out infinite alternate-reverse}
+.duck .nt{animation:notes 1.4s ease-in-out infinite}
+@keyframes dance{0%,100%{transform:rotate(-9deg) translateY(0)}50%{transform:rotate(9deg) translateY(-10px)}}
+@keyframes flap{to{transform:rotate(-28deg)}}@keyframes tap{to{transform:translateY(-6px)}}
+@keyframes notes{0%,100%{opacity:.3;transform:translateY(4px)}50%{opacity:1;transform:translateY(-6px)}}
+@media(max-width:640px){.score.wow{grid-template-columns:auto minmax(0,1fr)}.duck{grid-column:1/-1;justify-self:center}}
+.tabs button{padding:6px 13px;min-width:56px}
+.top .wrap{grid-template-columns:minmax(0,1fr) 300px!important;align-items:start}
+.top{background:radial-gradient(circle at 85% 20%,#6a45a6 0,transparent 45%),radial-gradient(circle at 10% 90%,#3d2766 0,transparent 40%),var(--band)}
+.art svg{width:100%;height:auto;overflow:visible}
+.art .m1{animation:fl 4s ease-in-out infinite}.art .m2{animation:fl 5s ease-in-out infinite .6s}.art .m3{animation:fl 4.6s ease-in-out infinite 1.2s}.art .m4{animation:fl 5.4s ease-in-out infinite .3s}.art .m5{animation:fl 3.8s ease-in-out infinite .9s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:760px){.top .wrap{grid-template-columns:minmax(0,1fr)!important}.art{order:-1;max-width:230px;margin:0 auto -6px}}
+
+.tp{display:block;text-align:right;font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-weight:700}
+</style></head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <div>
+   <h1>Microbiology 105 Practice Questions</h1>
+   <p class="sub" id="ttl"></p>
+   <div class="disc" role="note"><p class="ar">تنبيه مهم: هذه أسئلة تدريبية فقط، هدفها أن تختبر مذاكرتك وتعرف الأجزاء التي تحتاج إلى مراجعة. هذه ليست أسئلة الامتحان، ولا تمثّل أسئلة الامتحان الفعلي.</p><p class="en">These are practice questions to test your study and show you what to revise. They are not the exam questions.</p></div>
+   <nav class="tabs" aria-label="Choose a lecture"><button data-c="10">L10</button><button data-c="11">L11</button><button data-c="12">L12</button><button data-c="13">L13</button><button data-c="14">L14</button><button data-c="15">L15</button><button data-c="16">L16</button><button data-c="17">L17</button><button data-c="18">L18</button><button data-c="19">L19</button><button data-c="20">L20</button><button data-c="21">L21</button><button data-c="22">L22</button><button data-c="mixed">Mixed</button></nav>
+   <p id="tabwarn"></p>
+   <div class="meta"><span id="qn"></span><span id="mins"></span><span>0490-105</span></div>
+   <label class="name">Your name <input id="nm" autocomplete="name" placeholder="Write your name"></label>
+   <label class="name">Timer <span class="ar">المؤقت</span> <select id="tm"><option value="0">No timer</option><option value="10">10 minutes</option><option value="15">15 minutes</option><option value="20">20 minutes</option><option value="30">30 minutes</option><option value="45">45 minutes</option></select></label>
+  </div>
+  <div class="art" aria-hidden="true"><svg viewBox="0 0 320 230">
+<g fill="#fff" opacity=".35"><circle cx="30" cy="30" r="3"/><circle cx="290" cy="20" r="4"/><circle cx="300" cy="200" r="3"/><circle cx="20" cy="190" r="4"/><circle cx="160" cy="12" r="2.5"/><path d="M250 120 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/><path d="M60 110 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z"/></g>
+<g class="m1"><path d="M178 70 c20 -10 34 14 52 2 s26 -6 34 4" fill="none" stroke="#8fe3b0" stroke-width="4" stroke-linecap="round"/><rect x="90" y="48" width="96" height="46" rx="23" fill="#7ed9a3" stroke="#2f8f5b" stroke-width="3"/><circle cx="118" cy="66" r="5" fill="#173b2a"/><circle cx="142" cy="66" r="5" fill="#173b2a"/><circle cx="120" cy="64" r="1.6" fill="#fff"/><circle cx="144" cy="64" r="1.6" fill="#fff"/><path d="M122 78 q8 8 16 0" fill="none" stroke="#173b2a" stroke-width="3" stroke-linecap="round"/><circle cx="108" cy="78" r="5" fill="#ff9fb2" opacity=".7"/><circle cx="154" cy="78" r="5" fill="#ff9fb2" opacity=".7"/></g>
+<g class="m2"><circle cx="58" cy="150" r="26" fill="#ff9fc4" stroke="#c2477d" stroke-width="3"/><circle cx="96" cy="160" r="22" fill="#ffb3d1" stroke="#c2477d" stroke-width="3"/><circle cx="50" cy="146" r="4" fill="#5a1a36"/><circle cx="66" cy="146" r="4" fill="#5a1a36"/><path d="M52 158 q6 6 12 0" fill="none" stroke="#5a1a36" stroke-width="2.6" stroke-linecap="round"/><circle cx="90" cy="157" r="3.5" fill="#5a1a36"/><circle cx="103" cy="157" r="3.5" fill="#5a1a36"/><path d="M92 166 q4.5 4 9 0" fill="none" stroke="#5a1a36" stroke-width="2.4" stroke-linecap="round"/></g>
+<g class="m3"><polygon points="250,40 268,50 268,72 250,82 232,72 232,50" fill="#e9dcff" stroke="#7a52c7" stroke-width="3"/><circle cx="244" cy="60" r="3.5" fill="#3b2366"/><circle cx="256" cy="60" r="3.5" fill="#3b2366"/><path d="M245 68 q5 4 10 0" fill="none" stroke="#3b2366" stroke-width="2.4" stroke-linecap="round"/><rect x="246" y="82" width="8" height="34" rx="3" fill="#cbb6f5" stroke="#7a52c7" stroke-width="2.5"/><path d="M246 116 l-16 18 M254 116 l16 18 M246 116 l-6 22 M254 116 l6 22" stroke="#7a52c7" stroke-width="3" stroke-linecap="round"/></g>
+<g class="m4"><path d="M190 160 C170 128 212 116 222 138 C236 112 274 126 262 154 C292 160 278 200 250 196 C244 222 204 214 206 196 C176 202 168 172 190 160Z" fill="#ffc48a" stroke="#c46a1d" stroke-width="3"/><circle cx="222" cy="160" r="4.5" fill="#5a2c07"/><circle cx="240" cy="160" r="4.5" fill="#5a2c07"/><path d="M224 172 q7 7 14 0" fill="none" stroke="#5a2c07" stroke-width="2.8" stroke-linecap="round"/><circle cx="231" cy="186" r="9" fill="#ffad5c" opacity=".7"/></g>
+<g class="m5"><circle cx="150" cy="190" r="20" fill="#fff0a6" stroke="#b08900" stroke-width="3"/><circle cx="172" cy="176" r="11" fill="#fff0a6" stroke="#b08900" stroke-width="3"/><circle cx="144" cy="187" r="3.5" fill="#4a3a00"/><circle cx="156" cy="187" r="3.5" fill="#4a3a00"/><path d="M145 196 q5 4 10 0" fill="none" stroke="#4a3a00" stroke-width="2.4" stroke-linecap="round"/></g>
+</svg></div>
+ </div>
+</header>
+<section id="report" class="wrap" aria-live="polite"></section>
+
+
+<main class="wrap">
+ <label class="toggle"><input type="checkbox" id="allhelp"> Show word help (English + Arabic) under every question <span class="ar">إظهار معاني الكلمات</span></label>
+ <div id="qs"></div>
+</main>
+
+
+<div class="foot"><div class="wrap">
+ <div class="prog"><span id="cnt">0 of 34 answered</span><div class="trk"><i id="bar"></i></div></div>
+ <span id="clock" aria-live="off"></span>
+ <button class="main" id="go">Check my answers</button>
+ <span id="warn"></span>
+</div></div>
+
+<script>
+{
+const S=(w,h,body)=>`<svg viewBox="0 0 ${w} ${h}" role="img" xmlns="http://www.w3.org/2000/svg" font-family="Atkinson Hyperlegible,Arial,sans-serif" font-size="15"><rect width="${w}" height="${h}" rx="14" fill="#fffdf7" stroke="#e3dbc8"/>${body}</svg>`;
+const tag=(x,y,t,c='#0f5c6e')=>`<circle cx="${x}" cy="${y}" r="13" fill="${c}"/><text x="${x}" y="${y+5}" fill="#fff" font-weight="700" text-anchor="middle">${t}</text>`;
+const line=(x1,y1,x2,y2)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#333" stroke-width="1.6"/>`;
+const arr=(x1,y1,x2,y2,c='#333',w=2.2)=>{const a=Math.atan2(y2-y1,x2-x1),h=9;return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}"/><path d="M${x2} ${y2} L${x2-h*Math.cos(a-.45)} ${y2-h*Math.sin(a-.45)} L${x2-h*Math.cos(a+.45)} ${y2-h*Math.sin(a+.45)}Z" fill="${c}"/>`};
+const T_=(x,y,t,o='')=>`<text x="${x}" y="${y}" fill="#1b1f24" ${o}>${t}</text>`;
+const dots=(pts,c,r=3.4)=>pts.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`).join('');
+const rnd=(n,x0,y0,w,h,seed)=>{let s=seed,a=[];for(let i=0;i<n;i++){s=(s*9301+49297)%233280;const u=s/233280;s=(s*9301+49297)%233280;a.push([x0+u*w,y0+(s/233280)*h])}return a};
+const FIG={
+cell:S(560,300,`
+<ellipse cx="260" cy="150" rx="230" ry="125" fill="#eaf6f0" stroke="#2e8b57" stroke-width="3"/>
+<circle cx="200" cy="140" r="52" fill="#d9e8ff" stroke="#3561b0" stroke-width="3"/><circle cx="212" cy="132" r="16" fill="#3561b0" opacity=".55"/>
+<path d="M140 90 q-20 50 0 105 M128 82 q-30 60 0 125 M116 76 q-38 70 0 140" fill="none" stroke="#b35c2e" stroke-width="3"/>
+${dots([[140,96],[134,120],[134,150],[138,178],[128,88],[118,112],[118,150],[120,190],[110,130],[108,170]],'#7a2d0c',3)}
+<g fill="none" stroke="#7b4bb0" stroke-width="5" stroke-linecap="round"><path d="M300 100 q30 -14 60 0"/><path d="M296 114 q34 -14 68 0"/><path d="M296 128 q34 -14 68 0"/><path d="M300 142 q30 -14 60 0"/></g>
+<circle cx="345" cy="200" r="17" fill="#f5c542" stroke="#b08900" stroke-width="2.5"/>
+<ellipse cx="400" cy="140" rx="42" ry="22" fill="#ffd2bd" stroke="#d2552a" stroke-width="2.5"/><path d="M366 140 q8 -14 16 0 t16 0 t16 0 t16 0 t8 0" fill="none" stroke="#d2552a" stroke-width="2"/>
+${line(200,140,200,40)}${tag(200,30,'1')}${line(118,150,60,150)}${tag(46,150,'2')}${line(330,100,330,40)}${tag(330,30,'3')}${line(345,217,345,272)}${tag(345,283,'4')}${line(442,140,505,140)}${tag(520,140,'5')}`),
+mito:S(560,280,`
+<ellipse cx="270" cy="140" rx="210" ry="100" fill="#ffe3d3" stroke="#c4441d" stroke-width="5"/>
+<ellipse cx="270" cy="140" rx="188" ry="80" fill="#fff4ec" stroke="#e07b4f" stroke-width="3"/>
+<path d="M95 140 q20 -60 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t25 0" fill="none" stroke="#e07b4f" stroke-width="3"/>
+${dots([[150,170],[240,118],[300,172],[380,120],[200,110]],'#7a2d0c',4)}<path d="M330 150 c10 -10 22 8 12 16" fill="none" stroke="#3561b0" stroke-width="3"/>
+${line(330,44,360,26)}${tag(374,20,'A','#c4441d')}
+${line(150,78,110,40)}${tag(96,32,'B','#c4441d')}
+${line(215,140,215,250)}${tag(215,262,'C','#c4441d')}
+${line(345,150,470,232)}${tag(484,240,'D','#c4441d')}`),
+cilfla:S(560,260,`
+<ellipse cx="150" cy="130" rx="90" ry="55" fill="#e6f2ff" stroke="#3561b0" stroke-width="3"/>
+${Array.from({length:30},(_,i)=>{const a=i/30*Math.PI*2,x=150+90*Math.cos(a),y=130+55*Math.sin(a),x2=150+108*Math.cos(a),y2=130+68*Math.sin(a);return `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="#3561b0" stroke-width="2"/>`}).join('')}
+${T_(150,236,'Cell X','text-anchor="middle" font-weight="700"')}
+<ellipse cx="400" cy="130" rx="55" ry="38" fill="#e8f7ee" stroke="#2e8b57" stroke-width="3"/>
+<path d="M455 130 c20 -40 30 40 50 0 s30 40 45 0" fill="none" stroke="#2e8b57" stroke-width="3"/>
+${T_(420,236,'Cell Y','text-anchor="middle" font-weight="700"')}`),
+hyphae:S(560,250,`
+${T_(24,62,'A','font-weight="700" font-size="20"')}<rect x="50" y="40" width="470" height="40" rx="20" fill="#f3ead8" stroke="#8a6a2b" stroke-width="3"/>
+${[140,230,320,410].map(x=>`<line x1="${x}" y1="40" x2="${x}" y2="80" stroke="#8a6a2b" stroke-width="4"/>`).join('')}${dots([[95,60],[185,60],[275,60],[365,60],[460,60]],'#5b3d0f',6)}
+${T_(24,172,'B','font-weight="700" font-size="20"')}<rect x="50" y="150" width="470" height="40" rx="20" fill="#f3ead8" stroke="#8a6a2b" stroke-width="3"/>
+${dots([[80,165],[110,176],[150,166],[185,176],[220,164],[260,177],[300,166],[340,176],[380,164],[420,176],[455,166],[490,176]],'#5b3d0f',6)}`),
+yeast:S(560,240,`
+<ellipse cx="240" cy="125" rx="95" ry="75" fill="#fff2cc" stroke="#b08900" stroke-width="3"/>
+<circle cx="345" cy="95" r="40" fill="#fff2cc" stroke="#b08900" stroke-width="3"/>
+<circle cx="225" cy="130" r="22" fill="#d9e8ff" stroke="#3561b0" stroke-width="2.5"/><circle cx="350" cy="98" r="11" fill="#d9e8ff" stroke="#3561b0" stroke-width="2"/>
+${arr(420,60,385,80)}${T_(430,58,'new cell')}`),
+protists:S(600,270,`
+<path d="M70 140 C40 90 90 60 110 90 C120 50 170 60 160 100 C210 90 200 150 165 160 C190 200 130 220 115 185 C90 220 50 200 70 170 C30 170 40 140 70 140Z" fill="#e6f2ff" stroke="#3561b0" stroke-width="3"/><circle cx="118" cy="135" r="13" fill="#3561b0" opacity=".5"/>
+${T_(120,250,'A','text-anchor="middle" font-weight="700" font-size="20"')}
+<ellipse cx="300" cy="135" rx="85" ry="45" fill="#e8f7ee" stroke="#2e8b57" stroke-width="3"/>
+${Array.from({length:34},(_,i)=>{const a=i/34*Math.PI*2,x=300+85*Math.cos(a),y=135+45*Math.sin(a),x2=300+99*Math.cos(a),y2=135+55*Math.sin(a);return `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="#2e8b57" stroke-width="2"/>`}).join('')}
+<ellipse cx="290" cy="135" rx="16" ry="11" fill="#2e8b57" opacity=".5"/><circle cx="318" cy="130" r="6" fill="#2e8b57" opacity=".6"/>
+${T_(300,250,'B','text-anchor="middle" font-weight="700" font-size="20"')}
+<path d="M440 135 C460 100 520 105 535 135 C520 165 460 170 440 135Z" fill="#fde8f0" stroke="#b03565" stroke-width="3"/><circle cx="488" cy="135" r="9" fill="#b03565" opacity=".5"/>
+<path d="M535 135 c15 -25 22 25 35 0 s15 25 22 0" fill="none" stroke="#b03565" stroke-width="3"/>
+${T_(490,250,'C','text-anchor="middle" font-weight="700" font-size="20"')}`),
+release:S(600,290,`
+${T_(140,30,'A','text-anchor="middle" font-weight="700" font-size="20"')}
+<path d="M60 150 C60 80 110 60 140 60 C180 60 220 90 220 150 C220 200 190 230 150 232" fill="#eef2f6" stroke="#5a6b7c" stroke-width="3"/>
+<path d="M150 232 C110 232 70 205 62 175" fill="none" stroke="#5a6b7c" stroke-width="3" stroke-dasharray="6 8"/>
+${[[120,130],[160,150],[130,180],[95,215],[60,245],[40,200]].map(([x,y])=>`<polygon points="${x},${y-10} ${x+9},${y-5} ${x+9},${y+5} ${x},${y+10} ${x-9},${y+5} ${x-9},${y-5}" fill="#c4441d"/>`).join('')}
+${T_(140,280,'the cell bursts','text-anchor="middle"')}
+${T_(440,30,'B','text-anchor="middle" font-weight="700" font-size="20"')}
+<path d="M360 150 C360 85 410 65 440 65 C480 65 520 95 520 150 C520 205 480 232 440 232 C400 232 360 205 360 150Z" fill="#eef2f6" stroke="#5a6b7c" stroke-width="3"/>
+<path d="M420 70 C415 40 465 40 460 70" fill="#eef2f6" stroke="#5a6b7c" stroke-width="3"/><polygon points="440,44 448,49 448,58 440,63 432,58 432,49" fill="#c4441d"/>
+<circle cx="560" cy="110" r="20" fill="none" stroke="#5a6b7c" stroke-width="3"/><polygon points="560,99 569,104 569,116 560,121 551,116 551,104" fill="#c4441d"/>
+${[[430,140],[465,175]].map(([x,y])=>`<polygon points="${x},${y-10} ${x+9},${y-5} ${x+9},${y+5} ${x},${y+10} ${x-9},${y+5} ${x-9},${y-5}" fill="#c4441d"/>`).join('')}
+${T_(440,280,'viruses leave by budding','text-anchor="middle"')}`),
+odgraph:S(560,280,`
+${arr(70,240,520,240)}${arr(70,240,70,30)}
+${T_(290,272,'Time','text-anchor="middle"')}${T_(30,140,'OD','text-anchor="middle" transform="rotate(-90 30 140)"')}
+<path d="M75 90 C160 85 200 82 240 85 C300 95 330 170 380 205 C420 225 470 228 510 230" fill="none" stroke="#0f5c6e" stroke-width="4"/>
+${arr(240,40,240,78,'#c4441d')}${T_(250,40,'phages added','fill="#c4441d"')}`),
+ntype1:S(560,200,`
+${T_(280,32,'Microorganism 1','text-anchor="middle" font-weight="700" font-size="17"')}
+<rect x="20" y="50" width="165" height="130" rx="10" fill="#fff7d6" stroke="#b08900" stroke-width="2"/>${T_(102,76,'Energy source','text-anchor="middle" font-weight="700"')}<circle cx="102" cy="120" r="18" fill="#f5c542"/>${T_(102,165,'Light','text-anchor="middle"')}
+<rect x="198" y="50" width="165" height="130" rx="10" fill="#e6f2ff" stroke="#3561b0" stroke-width="2"/>${T_(280,76,'Electron source','text-anchor="middle" font-weight="700"')}${T_(280,120,'Reduced','text-anchor="middle"')}${T_(280,142,'inorganic','text-anchor="middle"')}${T_(280,164,'molecules','text-anchor="middle"')}
+<rect x="376" y="50" width="165" height="130" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(458,76,'Carbon source','text-anchor="middle" font-weight="700"')}${T_(458,130,'CO₂','text-anchor="middle" font-size="26" font-weight="700"')}`),
+ntype2:S(560,200,`
+${T_(280,32,'Microorganism 2','text-anchor="middle" font-weight="700" font-size="17"')}
+<rect x="20" y="50" width="165" height="130" rx="10" fill="#fff7d6" stroke="#b08900" stroke-width="2"/>${T_(102,76,'Energy source','text-anchor="middle" font-weight="700"')}${T_(102,118,'Oxidation of','text-anchor="middle"')}${T_(102,140,'organic','text-anchor="middle"')}${T_(102,162,'compounds','text-anchor="middle"')}
+<rect x="198" y="50" width="165" height="130" rx="10" fill="#e6f2ff" stroke="#3561b0" stroke-width="2"/>${T_(280,76,'Electron source','text-anchor="middle" font-weight="700"')}${T_(280,130,'Organic','text-anchor="middle"')}${T_(280,152,'molecules','text-anchor="middle"')}
+<rect x="376" y="50" width="165" height="130" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(458,76,'Carbon source','text-anchor="middle" font-weight="700"')}${T_(458,112,'Reduced, preformed','text-anchor="middle" font-size="13"')}${T_(458,132,'organic molecules','text-anchor="middle" font-size="13"')}${T_(458,152,'from other','text-anchor="middle" font-size="13"')}${T_(458,172,'organisms','text-anchor="middle" font-size="13"')}`),
+transport:S(640,300,`
+<rect x="10" y="125" width="620" height="44" fill="#f7e7b4"/>${[...Array(31)].map((_,i)=>`<circle cx="${20+i*20}" cy="131" r="5" fill="#d4a017"/><circle cx="${20+i*20}" cy="163" r="5" fill="#d4a017"/>`).join('')}
+${T_(16,30,'Outside','font-weight="700"')}${T_(16,290,'Inside','font-weight="700"')}
+${['A','B','C','D'].map((l,i)=>T_(80+i*155,56,l,'text-anchor="middle" font-weight="700" font-size="20"')).join('')}
+${dots(rnd(10,48,66,60,46,3),'#c4441d')}${dots([[70,220],[100,240]],'#c4441d')}${arr(80,90,80,215,'#c4441d')}
+<rect x="218" y="114" width="34" height="66" rx="10" fill="#2e8b57"/>${dots(rnd(10,200,66,70,46,7),'#3561b0')}${dots([[220,230],[250,250]],'#3561b0')}${arr(235,92,235,225,'#3561b0')}
+<rect x="372" y="114" width="34" height="66" rx="10" fill="#7b4bb0"/>${dots([[370,80],[400,92]],'#0f5c6e')}${dots(rnd(10,355,212,70,46,11),'#0f5c6e')}${arr(389,225,389,82,'#0f5c6e')}${T_(410,206,'ATP → ADP + P','font-size="13" font-weight="700"')}
+<rect x="527" y="114" width="34" height="66" rx="10" fill="#b03565"/>${T_(498,82,'H⁺','font-weight="700"')}${dots([[575,78]],'#c4441d')}${arr(512,92,530,225,'#b03565')}${arr(575,92,562,225,'#c4441d')}${T_(540,252,'H⁺ + molecule','font-size="13" text-anchor="middle"')}`),
+growth:S(600,300,`
+${arr(70,260,570,260)}${arr(70,260,70,25)}
+${T_(320,292,'Time','text-anchor="middle"')}${T_(30,150,'Log number of viable cells','text-anchor="middle" font-size="13" transform="rotate(-90 30 150)"')}
+<path d="M75 225 L150 222 C175 220 185 210 195 195 L290 75 C300 64 310 62 325 62 L400 62 C420 62 430 70 445 85 L500 140 C510 150 515 148 520 140 C528 128 536 150 545 142 C552 136 556 150 562 146" fill="none" stroke="#0f5c6e" stroke-width="4"/>
+${tag(112,200,'1')}${tag(232,150,'2')}${tag(362,40,'3')}${tag(484,100,'4')}${tag(545,112,'5')}`),
+satcurve:S(560,290,`
+${arr(80,250,530,250)}${arr(80,250,80,25)}
+${T_(305,282,'Substrate concentration','text-anchor="middle"')}${T_(38,140,'Rate of reaction','text-anchor="middle" transform="rotate(-90 38 140)"')}
+<line x1="80" y1="70" x2="520" y2="70" stroke="#999" stroke-dasharray="6 6"/>${T_(470,62,'Vmax','font-weight="700"')}
+<path d="M82 248 C120 140 180 95 260 82 C340 74 420 72 520 71" fill="none" stroke="#c4441d" stroke-width="4"/>
+<circle cx="150" cy="135" r="8" fill="#0f5c6e"/>${T_(122,128,'X','font-weight="700" font-size="18"')}
+<circle cx="440" cy="72" r="8" fill="#0f5c6e"/>${T_(434,100,'Y','font-weight="700" font-size="18"')}`),
+noncomp:S(600,260,`
+<path d="M60 120 L60 220 L260 220 L260 120 L195 120 L175 150 L145 150 L125 120 Z" fill="#cfe3f7" stroke="#3561b0" stroke-width="3"/>
+${T_(160,245,'Enzyme','text-anchor="middle" font-weight="700"')}
+<polygon points="125,118 145,148 175,148 195,118" fill="#f5c542" opacity=".0"/>
+<polygon points="128,60 192,60 172,92 148,92" fill="#f5c542" stroke="#b08900" stroke-width="2"/>${T_(160,48,'Substrate','text-anchor="middle"')}${arr(160,96,160,116,'#b08900')}
+${T_(160,174,'active site','text-anchor="middle" font-size="13"')}
+<circle cx="262" cy="200" r="16" fill="#c4441d"/>${T_(296,206,'Inhibitor','font-weight="700"')}
+${arr(330,150,390,150,'#333',3)}
+<path d="M420 120 L420 220 L580 220 L580 120 L530 120 L505 138 L495 138 L470 120 Z" fill="#cfe3f7" stroke="#3561b0" stroke-width="3"/>
+<circle cx="582" cy="200" r="16" fill="#c4441d"/>${T_(500,245,'Shape changed','text-anchor="middle" font-weight="700"')}
+<polygon points="468,60 532,60 512,92 488,92" fill="#f5c542" stroke="#b08900" stroke-width="2"/>${T_(500,112,'cannot fit','text-anchor="middle" font-size="13" fill="#c4441d"')}`),
+etc:S(620,300,`
+${T_(20,40,'Intermembrane space','font-weight="700"')}${T_(20,285,'Matrix','font-weight="700"')}
+<rect x="10" y="120" width="600" height="56" fill="#f7e7b4"/>
+${[100,200,300].map(x=>`<rect x="${x-24}" y="108" width="48" height="80" rx="12" fill="#3561b0"/>`).join('')}
+${T_(200,212,'electron transport chain','text-anchor="middle" font-size="13"')}
+${arr(70,150,330,150,'#f5c542',3)}${T_(40,232,'NADH','font-weight="700"')}${arr(78,226,96,186,'#333')}
+${[100,200,300].map(x=>arr(x,104,x,62,'#c4441d')+T_(x+10,72,'H⁺','fill="#c4441d" font-weight="700"')).join('')}
+${T_(330,164,'e⁻ → O₂','font-size="13"')}
+<rect x="455" y="100" width="56" height="94" rx="14" fill="#2e8b57"/><circle cx="483" cy="220" r="22" fill="#2e8b57"/>
+${tag(545,118,'X','#2e8b57')}${arr(483,60,483,96,'#c4441d')}${T_(493,62,'H⁺','fill="#c4441d" font-weight="700"')}${T_(483,272,'ADP + P → ATP','text-anchor="middle" font-weight="700"')}`),
+ferm:S(620,290,`
+<rect x="230" y="20" width="160" height="40" rx="10" fill="#fff7d6" stroke="#b08900" stroke-width="2"/>${T_(310,46,'Pyruvic acid','text-anchor="middle" font-weight="700"')}
+${arr(280,62,150,102)}${arr(340,62,470,102)}
+<rect x="40" y="105" width="220" height="40" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(150,131,'Lactobacillus, Streptococcus','text-anchor="middle" font-size="13"')}
+<rect x="360" y="105" width="220" height="40" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(470,131,'Saccharomyces','text-anchor="middle" font-weight="700"')}
+${arr(150,147,150,175)}${arr(470,147,470,175)}
+<rect x="70" y="178" width="160" height="38" rx="10" fill="#fde8f0" stroke="#b03565" stroke-width="2"/>${T_(150,203,'Lactic acid','text-anchor="middle"')}
+<rect x="390" y="178" width="160" height="38" rx="10" fill="#fde8f0" stroke="#b03565" stroke-width="2"/>${T_(470,205,'X = ?','text-anchor="middle" font-weight="700" font-size="18"')}
+${arr(150,218,150,240)}${arr(470,218,470,240)}${T_(150,265,'cheese, yogurt','text-anchor="middle"')}${T_(470,265,'wine, beer','text-anchor="middle"')}`),
+fates:S(620,280,`
+<rect x="250" y="20" width="120" height="40" rx="10" fill="#fff7d6" stroke="#b08900" stroke-width="2"/>${T_(310,46,'Pyruvate','text-anchor="middle" font-weight="700"')}
+${arr(270,62,110,120)}${arr(310,62,310,120)}${arr(350,62,510,120)}
+${tag(80,105,'A')}${tag(285,105,'B')}${tag(540,105,'C')}
+<rect x="40" y="125" width="150" height="44" rx="10" fill="#fde8f0" stroke="#b03565" stroke-width="2"/>${T_(115,153,'Lactate','text-anchor="middle"')}
+<rect x="230" y="125" width="160" height="44" rx="10" fill="#e6f2ff" stroke="#3561b0" stroke-width="2"/>${T_(310,153,'Acetyl-CoA + CO₂','text-anchor="middle"')}
+<rect x="430" y="125" width="160" height="44" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(510,153,'Acetaldehyde + CO₂','text-anchor="middle" font-size="14"')}
+${arr(310,171,310,205)}${arr(510,171,510,205)}
+<rect x="210" y="208" width="200" height="44" rx="10" fill="#e6f2ff" stroke="#3561b0" stroke-width="2"/>${T_(310,236,'Citric acid cycle','text-anchor="middle" font-size="14"')}
+<rect x="450" y="208" width="120" height="44" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(510,236,'Ethanol','text-anchor="middle"')}`),
+tonic:S(640,300,`
+${['A','B','C'].map((l,i)=>T_(110+i*210,34,l,'text-anchor="middle" font-weight="700" font-size="20"')).join('')}
+<circle cx="110" cy="150" r="80" fill="#e6f2ff" stroke="#3561b0" stroke-width="3"/>${dots(rnd(14,60,110,100,80,5),'#3561b0',3.2)}
+${dots(rnd(4,10,60,190,30,9).concat(rnd(3,10,240,190,30,13)),'#3561b0',3.2)}
+${arr(18,150,40,150,'#0f9bb4',3)}${arr(202,150,180,150,'#0f9bb4',3)}${arr(110,262,110,240,'#0f9bb4',3)}
+<rect x="250" y="88" width="140" height="124" rx="40" fill="#e6f2ff" stroke="#3561b0" stroke-width="3"/>${dots(rnd(10,268,104,104,92,17),'#3561b0',3.2)}${dots(rnd(10,232,50,180,30,21).concat(rnd(6,232,232,180,36,23)),'#3561b0',3.2)}
+${arr(232,140,248,140,'#0f9bb4',3)}${arr(392,160,408,160,'#0f9bb4',3)}${arr(248,165,232,165,'#0f9bb4',3)}${arr(408,135,392,135,'#0f9bb4',3)}
+<rect x="455" y="88" width="150" height="124" rx="40" fill="none" stroke="#8a6a2b" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M490 120 C500 100 560 104 570 128 C582 160 560 190 528 186 C490 182 478 150 490 120Z" fill="#e6f2ff" stroke="#3561b0" stroke-width="3"/>${dots(rnd(8,500,122,60,52,29),'#3561b0',3.2)}
+${dots(rnd(22,440,50,180,32,31).concat(rnd(16,440,226,180,40,37)).concat(rnd(8,462,100,20,100,41)),'#3561b0',3.2)}
+${arr(530,120,530,70,'#0f9bb4',3)}${arr(575,160,620,160,'#0f9bb4',3)}${arr(530,186,530,240,'#0f9bb4',3)}
+${T_(530,290,'cell wall (dashed)','text-anchor="middle" font-size="13"')}${T_(110,290,'blue dots = solute; arrows = water','text-anchor="middle" font-size="13"')}`),
+o2tubes:S(620,320,`
+${[0,1,2,3,4].map(i=>{const x=70+i*120;return `<rect x="${x-28}" y="40" width="56" height="240" rx="26" fill="#fff" stroke="#5a6b7c" stroke-width="3"/>`+tag(x,24,i+1)}).join('')}
+${dots(rnd(40,46,50,48,22,3),'#0f5c6e',3.2)}
+${dots(rnd(30,166,72,48,16,7),'#0f5c6e',3.2)}
+${dots(rnd(35,286,50,48,24,9).concat(rnd(26,286,80,48,190,11)),'#0f5c6e',3.2)}
+${dots(rnd(48,406,52,48,220,13),'#0f5c6e',3.2)}
+${dots(rnd(40,526,240,48,32,17),'#0f5c6e',3.2)}
+${T_(14,58,'O₂','font-weight="700" font-size="13"')}${T_(8,270,'no O₂','font-weight="700" font-size="13"')}
+${T_(310,308,'dots = where the microorganism grows','text-anchor="middle" font-size="13"')}`),
+fomite:S(600,280,`
+<path d="M262 120 L338 120 L326 210 L274 210 Z" fill="#e6f2ff" stroke="#3561b0" stroke-width="3"/>${T_(300,240,'shared cup','text-anchor="middle" font-weight="700"')}
+${dots(rnd(10,282,140,36,60,5),'#c4441d',3.5)}
+${[[80,70,'#c4441d','infected'],[520,70,'#5a6b7c',''],[80,210,'#5a6b7c',''],[520,210,'#5a6b7c','']].map(([x,y,c,t])=>`<circle cx="${x}" cy="${y-22}" r="14" fill="${c}"/><rect x="${x-14}" y="${y-6}" width="28" height="40" rx="10" fill="${c}"/>`+(t?T_(x,y+56,t,'text-anchor="middle" fill="#c4441d" font-weight="700"'):'')).join('')}
+${arr(110,80,255,140,'#c4441d',3)}${arr(345,150,490,80,'#c4441d',3)}${arr(270,190,110,210,'#c4441d',3)}${arr(330,190,490,210,'#c4441d',3)}`)
+};
+
+['growth','noncomp','etc','ferm','o2tubes','fomite','yeast','ntype1'].forEach(k=>delete FIG[k]);
+const card3=(title,e,el,c)=>S(560,200,`${T_(280,32,title,'text-anchor="middle" font-weight="700" font-size="17"')}
+<rect x="20" y="50" width="165" height="130" rx="10" fill="#fff7d6" stroke="#b08900" stroke-width="2"/>${T_(102,76,'Energy source','text-anchor="middle" font-weight="700"')}${e}
+<rect x="198" y="50" width="165" height="130" rx="10" fill="#e6f2ff" stroke="#3561b0" stroke-width="2"/>${T_(280,76,'Electron source','text-anchor="middle" font-weight="700"')}${el}
+<rect x="376" y="50" width="165" height="130" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(458,76,'Carbon source','text-anchor="middle" font-weight="700"')}${c}`);
+Object.assign(FIG,{
+extdig:S(600,250,`
+<rect x="40" y="105" width="520" height="44" rx="22" fill="#f3ead8" stroke="#8a6a2b" stroke-width="3"/>${T_(300,133,'fungal hypha','text-anchor="middle" font-weight="700"')}
+${[110,230,350,470].map(x=>arr(x,102,x-22,48,'#c4441d',3)).join('')}
+${[160,280,400,520].map(x=>arr(x+12,206,x,152,'#2e8b57',3)).join('')}
+${dots([[80,40],[210,36],[330,40],[450,36]],'#c4441d',6)}
+${[[150,214],[270,210],[390,214],[510,210]].map(([x,y])=>`<rect x="${x}" y="${y}" width="12" height="12" fill="#2e8b57"/>`).join('')}
+${T_(40,24,'enzymes released','fill="#c4441d" font-weight="700"')}${T_(300,247,'small nutrient molecules taken in','fill="#2e8b57" font-weight="700" text-anchor="middle"')}`),
+ntype3:card3('Microorganism 3',`<circle cx="102" cy="120" r="18" fill="#f5c542"/>${T_(102,165,'Light','text-anchor="middle"')}`,`${T_(280,130,'Organic','text-anchor="middle"')}${T_(280,152,'molecules','text-anchor="middle"')}`,`${T_(458,118,'Organic molecules','text-anchor="middle" font-size="13"')}${T_(458,138,'from other','text-anchor="middle" font-size="13"')}${T_(458,158,'organisms','text-anchor="middle" font-size="13"')}`),
+serial:S(640,280,`
+${[['Sample',60],['Tube 1',200],['Tube 2',340],['Tube 3',480]].map(([t,x],i)=>`<rect x="${x-24}" y="70" width="48" height="130" rx="20" fill="${i?'#e6f2ff':'#fde8f0'}" stroke="#5a6b7c" stroke-width="3"/>${T_(x,225,t,'text-anchor="middle" font-weight="700"')}${i?T_(x,248,'9 mL broth','text-anchor="middle" font-size="13"'):''}`).join('')}
+${[60,200,340].map(x=>arr(x+30,62,x+110,62,'#0f5c6e',3)+T_(x+70,50,'1 mL','text-anchor="middle" font-size="13" font-weight="700"')).join('')}
+${arr(508,140,552,140,'#0f5c6e',3)}${T_(530,128,'0.1 mL','text-anchor="middle" font-size="13" font-weight="700"')}
+<ellipse cx="588" cy="140" rx="32" ry="20" fill="#fff7d6" stroke="#b08900" stroke-width="3"/>${dots(rnd(16,568,130,40,20,5),'#b08900',2.6)}${T_(588,190,'45 colonies','text-anchor="middle" font-size="13" font-weight="700"')}`),
+phcurve:S(560,280,`
+${arr(70,240,520,240)}${arr(70,240,70,25)}
+${T_(295,272,'pH','text-anchor="middle"')}${T_(32,135,'Enzyme activity','text-anchor="middle" transform="rotate(-90 32 135)"')}
+<path d="M90 236 C170 230 220 60 290 60 C360 60 410 230 490 236" fill="none" stroke="#7b4bb0" stroke-width="4"/>
+<circle cx="290" cy="60" r="8" fill="#c4441d"/>${T_(304,52,'P','font-weight="700" font-size="18"')}
+${[2,4,6,8,10,12].map((v,i)=>T_(100+i*76,258,v,'text-anchor="middle" font-size="13"')).join('')}`),
+chain:S(640,170,`
+${[['NADH',60,'#fff7d6'],['FeS',190,'#e6f2ff'],['X',320,'#ffe2d4'],['Cytochromes',450,'#e6f2ff'],['O₂',580,'#e8f7ee']].map(([t,x,c])=>`<rect x="${x-52}" y="60" width="104" height="50" rx="12" fill="${c}" stroke="#5a6b7c" stroke-width="2"/>${T_(x,91,t,'text-anchor="middle" font-weight="700" font-size="'+(t==='X'?20:15)+'"')}`).join('')}
+${[112,242,372,502].map(x=>arr(x,85,x+24,85,'#c4441d',3)).join('')}
+${T_(320,145,'e⁻ travel from left to right along the ETC','text-anchor="middle" font-size="13"')}`),
+routes:S(640,300,`
+<rect x="250" y="16" width="140" height="40" rx="10" fill="#fff7d6" stroke="#b08900" stroke-width="2"/>${T_(320,42,'Glucose','text-anchor="middle" font-weight="700"')}
+${arr(290,58,150,108)}${arr(350,58,490,108)}
+${T_(120,96,'Route 1','font-weight="700"')}${T_(470,96,'Route 2','font-weight="700"')}
+<rect x="40" y="112" width="230" height="44" rx="10" fill="#e6f2ff" stroke="#3561b0" stroke-width="2"/>${T_(155,140,'ETC with O₂ as acceptor','text-anchor="middle"')}
+<rect x="370" y="112" width="240" height="44" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(490,140,'Pyruvate used as acceptor','text-anchor="middle"')}
+${arr(155,158,155,196)}${arr(490,158,490,196)}
+<rect x="40" y="200" width="230" height="44" rx="10" fill="#e6f2ff" stroke="#3561b0" stroke-width="2"/>${T_(155,228,'CO₂ + H₂O (complete)','text-anchor="middle"')}
+<rect x="370" y="200" width="240" height="44" rx="10" fill="#e8f7ee" stroke="#2e8b57" stroke-width="2"/>${T_(490,228,'Organic end-product','text-anchor="middle"')}
+${T_(155,276,'many ATP','text-anchor="middle" font-weight="700"')}${T_(490,276,'few ATP','text-anchor="middle" font-weight="700"')}`),
+butan:S(560,280,`
+${arr(80,230,520,230)}${arr(80,230,80,25)}${T_(36,130,'Amount produced','text-anchor="middle" transform="rotate(-90 36 130)"')}
+${[['Butanediol',170,'#7b4bb0'],['Ethanol',150,'#3561b0'],['Lactic acid',45,'#2e8b57'],['Formic acid',35,'#d4a017']].map(([t,h,c],i)=>`<rect x="${110+i*105}" y="${228-h}" width="64" height="${h}" rx="6" fill="${c}"/>${T_(142+i*105,252,t,'text-anchor="middle" font-size="13" font-weight="700"')}`).join('')}`),
+cardinal:S(560,280,`
+${arr(70,240,520,240)}${arr(70,240,70,25)}
+${T_(295,272,'Temperature','text-anchor="middle"')}${T_(32,135,'Growth rate','text-anchor="middle" transform="rotate(-90 32 135)"')}
+<path d="M110 238 C200 200 300 70 360 60 C390 56 410 110 440 238" fill="none" stroke="#c4441d" stroke-width="4"/>
+${[[110,238,'X'],[360,60,'Y'],[440,238,'Z']].map(([x,y,t])=>`<circle cx="${x}" cy="${y}" r="8" fill="#0f5c6e"/>${T_(x+(t==='Y'?14:-6),y-14,t,'font-weight="700" font-size="18"')}`).join('')}`),
+mfc:S(620,280,`
+<rect x="40" y="70" width="230" height="170" rx="12" fill="#fff7d6" stroke="#8a6a2b" stroke-width="3"/>${T_(155,262,'organic material','text-anchor="middle" font-weight="700"')}
+<rect x="220" y="90" width="24" height="130" fill="#5a6b7c"/>${T_(214,58,'electrode','text-anchor="end" font-size="13" font-weight="700"')}
+${[[90,120],[140,170],[100,205],[175,120],[170,210]].map(([x,y])=>`<rect x="${x-14}" y="${y-7}" width="28" height="14" rx="7" fill="#2e8b57"/>`+arr(x+16,y,212,y>150?170:130,'#c4441d',2)).join('')}
+<path d="M232 90 V40 H470 V95" fill="none" stroke="#333" stroke-width="3"/>${T_(350,32,'e⁻ →','text-anchor="middle" font-weight="700" fill="#c4441d"')}
+<circle cx="470" cy="120" r="26" fill="#ffe680" stroke="#b08900" stroke-width="3"/><path d="M460 146 h20 v14 h-20z" fill="#5a6b7c"/>
+${[[-40,-10],[40,-10],[0,-44],[-30,-38],[30,-38]].map(([dx,dy])=>`<line x1="${470+dx*0.7}" y1="${120+dy*0.7}" x2="${470+dx}" y2="${120+dy}" stroke="#d4a017" stroke-width="3"/>`).join('')}
+<path d="M470 160 V240 H244" fill="none" stroke="#333" stroke-width="3"/>${T_(470,270,'light bulb','text-anchor="middle" font-weight="700"')}`)
+});
+
+const TF=['True','False'];
+const LEC={};
+LEC['10']={n:'Eukaryotic cells (1): structures and functions',
+T:{
+ en:{n:'Eukaryotic features and the cell envelope',r:'slides 3–10',k:'A true nucleus and membrane-bound organelles make eukaryotes different. They are usually larger than bacteria and archaea. The plasma membrane is a lipid bilayer (sphingolipids, sterols, phospholipids). Algal walls: cellulose, pectin, silica, calcium carbonate. Fungal walls: chitin and glucan.'},
+ cy:{n:'Cytoplasm and cytoskeleton',r:'slides 11–16',k:'Cytosol + cytoskeleton. Actin filaments: amoeboid movement, shape change, endocytosis, cytokinesis. Intermediate filaments: keratin and vimentin, strong, structural. Microtubules: α- and β-tubulin, separate chromosomes, cell movement, shape.'},
+ em:{n:'ER, Golgi apparatus and lysosomes',r:'slides 17–21',k:'Rough ER has ribosomes (secreted proteins); smooth ER has none (lipids). Golgi: 4–8 stacked cisternae, cis face near ER, trans face far from ER, packages materials for secretion. Lysosomes: single membrane, hydrolases, acidic inside (pump protons).'}
+},
+Q:[
+{s:'en',t:['tf'],q:'The presence of a nucleus for DNA storage is the most profound difference between eukaryotes and bacterial and archaeal cells.',o:TF,a:0,w:'This is true. A true nucleus (and membrane-bound organelles) is the main difference.',r:'slide 3',v:[['profound','عميق / أساسي'],['storage','تخزين']]},
+{s:'en',t:['tf'],q:'Eukaryotic cells are typically smaller than bacterial and archaeal cells.',o:TF,a:1,w:'They are typically LARGER than bacterial and archaeal cells, although large and small extremes exist.',r:'slide 6',v:[['typically','عادةً'],['smaller','أصغر']]},
+{s:'cy',t:['tf'],q:'Microtubules are shaped like thin cylinders and are composed of α- and β-tubulin.',o:TF,a:0,w:'This is true. Microtubules are made of two protein subunits: α- and β-tubulin.',r:'slide 15',v:[['cylinders','أسطوانات'],['composed of','مكوّن من']]},
+{s:'em',t:['tf'],q:'Smooth ER has ribosomes on its outer surface and is important in cells that secrete many proteins.',o:TF,a:1,w:'That describes ROUGH ER. Smooth ER has no ribosomes and is important in cells that make lipids.',r:'slide 17',v:[['outer surface','السطح الخارجي'],['secrete','يُفرز']]},
+{s:'em',t:['tf'],q:'Lysosomes contain hydrolases that function best under slightly acidic conditions.',o:TF,a:0,w:'This is true. Lysosomes keep an acidic inside by pumping protons into their interior.',r:'slide 21',v:[['slightly acidic','حمضي قليلاً'],['function best','تعمل بأفضل شكل']]},
+{s:'en',t:['mcq'],q:'The cell walls of fungal cells contain ..........',o:['cellulose and pectin.','chitin and glucan.','silica only.','calcium carbonate only.'],a:1,w:'Fungal walls: chitin and glucan. Cellulose, pectin, silica and calcium carbonate are found in algal walls.',r:'slide 10',v:[['cell wall','جدار الخلية']]},
+{s:'en',t:['neg'],q:'All of the following can be found in the cell walls of photosynthetic algae <b class="neg">EXCEPT</b> ..........',o:['cellulose.','pectin.','silica.','chitin.'],a:3,w:'Chitin is in fungal cell walls, not algal walls.',r:'slide 10',v:[['EXCEPT','باستثناء / ما عدا'],['photosynthetic','قادر على البناء الضوئي']]},
+{s:'en',t:['mcq'],q:'The plasma membrane of eukaryotes is a lipid bilayer. Its lipids include ..........',o:['sphingolipids, sterols and phospholipids.','chitin and glucan.','cellulose and pectin.','actin and tubulin.'],a:0,w:'The eukaryotic membrane lipids are sphingolipids, sterols and phospholipids.',r:'slide 9',v:[['lipid bilayer','طبقة دهنية مزدوجة']]},
+{s:'cy',t:['mcq'],q:'Which cytoskeleton filament is assembled from keratin and vimentin, and is flexible yet very strong?',o:['Actin filaments','Intermediate filaments','Microtubules','Cisternae'],a:1,w:'Intermediate filaments are made of keratin and vimentin; they play a structural role.',r:'slide 14',v:[['flexible','مرن'],['assembled','مُجمَّع']]},
+{s:'cy',t:['mcq'],q:'Amoeboid movement, endocytosis and cytokinesis are major functions of ..........',o:['microtubules.','intermediate filaments.','actin filaments (microfilaments).','lysosomes.'],a:2,w:'Actin filaments move cell structures, help the cell change shape, and work in endocytosis and cytokinesis.',r:'slide 13',v:[['amoeboid movement','الحركة الأميبية'],['endocytosis','الإدخال الخلوي']]},
+{s:'cy',t:['mcq'],q:'Which filaments separate chromosomes during mitosis and meiosis?',o:['Microtubules','Actin filaments','Intermediate filaments','Smooth ER'],a:0,w:'Microtubules separate chromosomes, and they also help in cell movement and support.',r:'slide 15',v:[['separate','يفصل']]},
+{s:'em',t:['blank'],q:'The .......... face of the Golgi apparatus is the forming face closest to the ER, while the .......... face is the maturing face farthest from the ER.',o:['trans / cis','cis / trans','rough / smooth','outer / inner'],a:1,w:'Cis = forming face, closest to the ER. Trans = maturing face, farthest from the ER.',r:'slide 19',v:[['closest','الأقرب'],['farthest','الأبعد'],['forming / maturing','التكوين / النضج']]},
+{s:'em',t:['mcq'],q:'The major function of the Golgi apparatus is to ..........',o:['digest nutrients.','separate chromosomes.','synthesize rRNA.','package materials and prepare them for secretion.'],a:3,w:'The Golgi packages materials and prepares them for secretion. Lysosomes digest nutrients.',r:'slide 20',v:[['package','يُغلّف / يحزم'],['prepare','يُجهّز']]},
+{s:'em',t:['fig'],f:'cell',q:'Look at the figure. Which number points to the organelle made of stacked, flattened cisternae (4 to 8 in a stack) that packages materials for secretion?',o:['1','2','3','4'],a:2,w:'Number 3 is the Golgi apparatus: a stack of flattened sacs (cisternae).',r:'slides 19–20',v:[['stacked','مُكدَّس'],['flattened','مُسطّح']]},
+{s:'em',t:['fig'],f:'cell',q:'In the figure, structure 2 is a network of membranes with ribosomes on its surface. It is the ..........',o:['Golgi apparatus.','lysosome.','rough endoplasmic reticulum.','smooth endoplasmic reticulum.'],a:2,w:'Ribosomes on the surface = rough ER. Smooth ER has no ribosomes.',r:'slide 17',v:[['network','شبكة'],['surface','سطح']]}
+]};
+
+LEC['11']={n:'Eukaryotic cells (2): mitochondria, nucleus, ribosomes, cilia and flagella',
+T:{
+ mi:{n:'Mitochondria',r:'slides 4–6',k:'About the size of bacteria; site of ATP by cellular respiration. Two membranes; cristae are infoldings that increase surface area; the matrix (inside the inner membrane) has ribosomes, mitochondrial DNA and phosphate granules.'},
+ nu:{n:'Nucleus, nucleolus and ribosomes',r:'slides 7–11',k:'Nucleus holds chromosomes; chromatin = DNA + histones. Nuclear envelope: two membranes, continuous with ER, outer one has ribosomes, nuclear pore complexes. Nucleolus: rRNA synthesis, no membrane. Ribosomes 80S (60S + 40S); bound to ER → membrane or secreted proteins; free → other proteins.'},
+ mo:{n:'Cilia, flagella and chloroplasts',r:'slides 12–14',k:'Flagella: 100–200 μm, long whip-like, undulating movement, fewer. Cilia: 5–20 μm, short hair-like, beat like oars, more numerous. Chloroplasts: plastids, two membranes, stroma (site of photosynthesis), DNA, ribosomes, starch, thylakoids.'}
+},
+Q:[
+{s:'mi',t:['tf'],q:'Mitochondria are about the same size and shape as bacterial cells.',o:TF,a:0,w:'This is true. They are the “powerhouses” of most eukaryotic cells.',r:'slide 5',v:[['same size','نفس الحجم'],['powerhouse','محطة الطاقة']]},
+{s:'nu',t:['tf'],q:'Chromatin is a complex of DNA and proteins called histones.',o:TF,a:0,w:'This is true. Histones wrap the DNA around them.',r:'slide 7',v:[['complex','مُعقّد (مركّب)'],['wrap','يلفّ']]},
+{s:'nu',t:['tf'],q:'The nucleolus is enclosed by a membrane, and it is the site of protein synthesis.',o:TF,a:1,w:'The nucleolus is NOT membrane-enclosed, and it is the site of rRNA synthesis.',r:'slide 10',v:[['enclosed','محاط'],['site','موقع']]},
+{s:'mo',t:['tf'],q:'Eukaryotic flagella are 5 to 20 μm long and beat with two phases, working like oars.',o:TF,a:1,w:'That describes CILIA. Flagella are 100 to 200 μm long and move in an undulating way.',r:'slide 12',v:[['oars','مجاديف'],['phases','مراحل']]},
+{s:'mi',t:['mcq'],q:'Cristae in the mitochondrion are ..........',o:['infoldings that increase the surface area.','pores in the nuclear envelope.','stacks of thylakoids.','the outer covering of the chloroplast.'],a:0,w:'Cristae are infoldings that increase surface area.',r:'slide 6',v:[['infoldings','طيّات داخلية'],['surface area','مساحة السطح']]},
+{s:'mi',t:['neg'],q:'The mitochondrial matrix contains all of the following <b class="neg">EXCEPT</b> ..........',o:['ribosomes.','mitochondrial DNA.','large phosphate granules.','thylakoids.'],a:3,w:'Thylakoids are in chloroplasts. The matrix has ribosomes, mitochondrial DNA and phosphate granules.',r:'slide 6',v:[['matrix','الحشوة'],['granules','حبيبات']]},
+{s:'nu',t:['mcq'],q:'Which statement describes the nuclear envelope?',o:['It is a single membrane with no pores.','It has two membranes, is continuous with the ER, and its outer membrane is covered with ribosomes.','It is found only in prokaryotes.','It is the site of rRNA synthesis.'],a:1,w:'The nuclear envelope = outer + inner membrane, continuous with the ER, ribosomes on the outer membrane.',r:'slide 8',v:[['continuous with','متصل بـ'],['covered with','مُغطّى بـ']]},
+{s:'nu',t:['mcq'],q:'Materials are transported into or out of the nucleus through ..........',o:['cristae.','the nucleolus.','thylakoids.','nuclear pore complexes.'],a:3,w:'Nuclear pore complexes are proteins that form pores through the envelope.',r:'slide 9',v:[['transported','يُنقل'],['pores','ثقوب']]},
+{s:'nu',t:['num'],q:'Eukaryotic ribosomes are .......... in size and are made of .......... subunits.',o:['70S / 50S + 30S','80S / 60S + 40S','80S / 50S + 30S','60S / 40S + 20S'],a:1,w:'Eukaryotic ribosomes are 80S (60S + 40S). Bacterial and archaeal ribosomes are smaller: 70S.',r:'slide 11',v:[['subunits','وحدات فرعية'],['size','حجم']]},
+{s:'nu',t:['mcq'],q:'Ribosomes bound to the rough ER synthesize ..........',o:['nonsecretory proteins only.','rRNA.','integral membrane or secreted proteins.','lipids.'],a:2,w:'RER ribosomes make membrane or secreted proteins; free ribosomes make nonsecretory, nonmembrane proteins.',r:'slide 11',v:[['bound to','مرتبطة بـ'],['integral membrane','غشائي مُدمج']]},
+{s:'mo',t:['mcq'],q:'Compared with flagella, cilia are ..........',o:['longer and fewer.','not used for movement.','shorter and more numerous.','found only in plants.'],a:2,w:'Cilia are shorter (5–20 μm) and more numerous; flagella are longer (100–200 μm) and fewer.',r:'slides 12 and 14',v:[['numerous','كثيرة العدد'],['compared with','مقارنةً بـ']]},
+{s:'mo',t:['mcq'],q:'In chloroplasts, photosynthesis takes place in the .........., a matrix surrounded by the inner membrane.',o:['stroma','cristae','nucleolus','cytosol'],a:0,w:'The stroma is the site of photosynthesis in the chloroplast.',r:'slide 13',v:[['takes place','يحدث'],['surrounded by','محاط بـ']]},
+{s:'mo',t:['tf'],q:'Chloroplasts are surrounded by two membranes and contain DNA and ribosomes.',o:TF,a:0,w:'This is true. They also contain lipid droplets, starch granules and thylakoids.',r:'slide 13',v:[['contain','يحتوي']]},
+{s:'mi',t:['fig'],f:'mito',q:'In the figure of the mitochondrion, where are the mitochondrial ribosomes, mitochondrial DNA and phosphate granules found?',o:['A','B','C','D'],a:3,w:'D is the matrix, enclosed by the inner membrane. It holds ribosomes, mitochondrial DNA and phosphate granules.',r:'slide 6',v:[['found','موجود']]},
+{s:'mo',t:['fig'],f:'cilfla',q:'Look at the figure. Cell X moves with many short structures (5 to 20 μm) that beat like oars. These structures are ..........',o:['flagella.','cilia.','pseudopodia.','cristae.'],a:1,w:'Many short, hair-like structures that beat like oars are cilia. Cell Y has one long flagellum.',r:'slide 12',v:[['beat','يضرب / يتحرك'],['short','قصير']]}
+]};
+
+LEC['12']={n:'Eukaryotic cells (3): the diversity of fungi',
+T:{
+ gc:{n:'General characteristics of fungi',r:'slides 3–6',k:'Eukaryotic, spore-bearing, no chlorophyll (no photosynthesis). Most are saprophytes; they digest food outside with extracellular enzymes. Walls: chitin and glucans. Yeasts: unicellular, budding. Molds: multicellular hyphae → mycelium; hyphae septate (cross-walls) or coenocytic (no cross-walls). Non-motile except chytrids (zoospores).'},
+ cl:{n:'Classification of eukaryotes',r:'slides 8–10',k:'Three-domain (Woese, late 1970s) vs five-kingdom (Whittaker, 1969). Classification keeps changing: 6 supergroups (2005), 8 supergroups (2010), 2020 revision kept 8.'},
+ ph:{n:'The six fungal groups',r:'slides 12–23',k:'Microsporidia: no mitochondria, obligate intracellular parasites. Chytrids: motile zoospores. Zygomycetes (Rhizopus): coenocytic, zygospores + sporangiospores. Glomeromycetes (Glomus): mycorrhizae, obligate plant symbionts. Ascomycota (Saccharomyces, Aspergillus): septate, ascospores in an ascus, conidia. Basidiomycota (Agaricus): septate, basidiospores on basidia.'},
+ im:{n:'Importance of fungi',r:'slide 25',k:'Decomposers; mycorrhizae and lichens; S. cerevisiae for bread and beer; Penicillium makes penicillin; organic acids and enzymes; diseases (candidiasis, aspergillosis, athlete’s foot); food (mushrooms, truffles).'}
+},
+Q:[
+{s:'gc',t:['tf'],q:'Fungi contain chlorophyll and perform photosynthesis.',o:TF,a:1,w:'Fungi lack chlorophyll, so they do not perform photosynthesis.',r:'slide 3',v:[['lack','تفتقر إلى'],['chlorophyll','الكلوروفيل (اليخضور)']]},
+{s:'gc',t:['tf'],q:'Septate hyphae have cross-walls, while coenocytic (aseptate) hyphae have no cross-walls.',o:TF,a:0,w:'This is true. Septa = cross-walls.',r:'slide 5',v:[['cross-walls','جدر عرضية'],['while','بينما']]},
+{s:'ph',t:['tf'],q:'Microsporidia lack mitochondria and are obligate intracellular parasites of humans, fish and insects.',o:TF,a:0,w:'This is true. They also have a reduced genome, and their wall has chitin and trehalose.',r:'slides 12–13',v:[['obligate','إجباري'],['intracellular','داخل الخلية']]},
+{s:'cl',t:['tf'],q:'In 2010, eukaryotes were rearranged into 6 supergroups, and the 2020 revision changed this to 3 supergroups.',o:TF,a:1,w:'6 supergroups was 2005. In 2010 they became 8 supergroups, and the 2020 revision KEPT the 8-supergroup system.',r:'slide 9',v:[['rearranged','أُعيد ترتيبها'],['revision','مراجعة / تعديل']]},
+{s:'gc',t:['mcq'],q:'Most fungi are saprophytes. This means that they ..........',o:['decompose dead organic matter.','make food by photosynthesis.','live only inside human cells.','move with flagella.'],a:0,w:'Saprophytes decompose (break down) dead organic matter.',r:'slide 3',v:[['decompose','يُحلّل'],['dead organic matter','المادة العضوية الميتة']]},
+{s:'gc',t:['blank'],q:'Yeasts are .........., while molds are ..........',o:['multicellular / unicellular','unicellular and reproduce by budding / multicellular with hyphae that form a mycelium','filamentous / non-filamentous','motile / non-motile'],a:1,w:'Yeasts: unicellular, budding. Molds: multicellular, filamentous hyphae that form a mycelium.',r:'slide 5',v:[['budding','التبرعم'],['mycelium','الغزل الفطري (الميسيليوم)']]},
+{s:'gc',t:['mcq'],q:'Fungi are non-motile, except for one group that forms motile zoospores. Which group is it?',o:['Chytrids','Zygomycetes','Ascomycota','Basidiomycota'],a:0,w:'Chytrids (Chytridiomycota) form motile, flagellated zoospores.',r:'slides 6 and 15',v:[['non-motile','غير متحرك'],['except','ما عدا']]},
+{s:'ph',t:['mcq'],q:'Ascospores are the sexual spores of ..........',o:['Zygomycetes.','Ascomycota.','Basidiomycota.','Chytrids.'],a:1,w:'Ascospores (in an ascus) = Ascomycota. Zygospores = Zygomycetes. Basidiospores = Basidiomycota.',r:'slides 6 and 21',v:[['sexual spores','الأبواغ الجنسية']]},
+{s:'ph',t:['mcq'],q:'Which group are obligate symbionts that form mycorrhizae with plant roots?',o:['Microsporidia','Zygomycetes','Chytridiomycota','Glomeromycetes'],a:3,w:'Glomeromycetes (Glomus) help the plant absorb water and nutrients; the plant gives them carbohydrates.',r:'slides 18–19',v:[['symbionts','متعايشات'],['roots','الجذور']]},
+{s:'ph',t:['mcq'],q:'Rhizopus stolonifer belongs to .........., which forms zygospores when environmental conditions are not favorable.',o:['Ascomycota','Basidiomycota','Zygomycetes','Glomeromycetes'],a:2,w:'Zygomycetes (Rhizopus) form dormant zygospores in unfavorable environments.',r:'slides 16–17',v:[['favorable','ملائم'],['dormant','خامل']]},
+{s:'ph',t:['mcq'],q:'Agaricus (a mushroom) belongs to .........., whose sexual spores are basidiospores on basidia.',o:['Basidiomycota (club fungi)','Ascomycota (sac fungi)','Chytrids','Microsporidia'],a:0,w:'Agaricus is in Basidiomycota, the club fungi.',r:'slides 22–23',v:[['mushroom','فطر عيش الغراب']]},
+{s:'ph',t:['neg'],q:'Saccharomyces cerevisiae and Aspergillus belong to Ascomycota. Which statement about Ascomycota is <b class="neg">NOT TRUE</b>?',o:['Their asexual spores are conidia.','Their sexual spores are ascospores in an ascus.','They have septate hyphae and unicellular forms.','They are motile with flagellated zoospores.'],a:3,w:'Ascomycota are not motile. Only chytrids form motile zoospores.',r:'slides 20–21',v:[['asexual','لاجنسي'],['motile','متحرك']]},
+{s:'im',t:['mcq'],q:'Which fungus produces the antibiotic penicillin?',o:['Saccharomyces cerevisiae','Agaricus','Penicillium','Rhizopus'],a:2,w:'Penicillium produces penicillin. S. cerevisiae is used for bread and beer.',r:'slide 25',v:[['produces','يُنتج'],['antibiotic','مضاد حيوي']]},
+{s:'gc',t:['fig'],f:'hyphae',q:'In the figure, hypha B has no cross-walls and many nuclei in one long cell. Hypha B is ..........',o:['septate.','a budding yeast.','coenocytic (aseptate).','an ascus.'],a:2,w:'No cross-walls = coenocytic (aseptate). Hypha A, with cross-walls, is septate.',r:'slide 5',v:[['nuclei','أنوية'],['hypha','خيط فطري']]},
+{s:'gc',t:['fig'],f:'yeast',q:'The figure shows a unicellular fungus making a new cell. This fungus and this type of reproduction are ..........',o:['a mold, by hyphae.','a yeast, by budding.','a chytrid, by zoospores.','a mushroom, by basidiospores.'],a:1,w:'Yeasts are unicellular and reproduce by budding.',r:'slide 5',v:[['unicellular','وحيد الخلية'],['reproduction','التكاثر']]}
+]};
+
+LEC['13']={n:'Eukaryotic cells (4): the diversity of protists',
+T:{
+ gc:{n:'General characteristics of protists',r:'slides 2–6',k:'Unicellular, colonial or simple multicellular eukaryotes; some have a pellicle; live in moist or aquatic habitats. Phycology = algae, protozoology = protozoa, protistology = protists. Vacuoles: contractile (osmotic balance), secretory, phagocytic. Move by cilia, flagella, pseudopodia. Autotrophs, heterotrophs or mixotrophs. Encystment. Reproduce mainly by binary fission; many also sexually.'},
+ gr:{n:'The three groups of protists',r:'slides 10–16',k:'Algae-like: chloroplasts, photosynthesis, primary producers, walls with cellulose or silica (diatoms). Protozoa: heterotrophic ingestive feeders; amoeboid (pseudopodia, Amoeba proteus), ciliates (cilia, pellicle, two nuclei, Paramecium), flagellates (flagella, Trypanosoma). Fungus-like: saprophytic, slime molds and water molds (Oomycota), spores.'}
+},
+Q:[
+{s:'gc',t:['tf'],q:'Protists are unicellular, colonial or simple multicellular eukaryotic microorganisms.',o:TF,a:0,w:'This is true. They have a membrane-bound nucleus and organelles.',r:'slide 3',v:[['colonial','مستعمراتي'],['simple','بسيط']]},
+{s:'gc',t:['tf'],q:'Mixotrophs are protists that are both heterotrophs and autotrophs.',o:TF,a:0,w:'This is true. Algae are autotrophs, protozoa are mainly heterotrophs, and mixotrophs are both.',r:'slide 5',v:[['both','كلاهما']]},
+{s:'gc',t:['tf'],q:'Protists reproduce sexually only, and none of them can reproduce by binary fission.',o:TF,a:1,w:'Protists generally reproduce ASEXUALLY, mainly by binary fission, though many can also reproduce sexually.',r:'slide 6',v:[['only','فقط'],['binary fission','الانشطار الثنائي']]},
+{s:'gr',t:['tf'],q:'Fungus-like protists are photosynthetic and contain chloroplasts.',o:TF,a:1,w:'Fungus-like protists are saprophytic (decomposers). The algae-like protists have chloroplasts.',r:'slides 12 and 15',v:[['photosynthetic','قادر على البناء الضوئي']]},
+{s:'gc',t:['mcq'],q:'Phycology is the study of ..........',o:['algae.','protozoa.','fungi.','viruses.'],a:0,w:'Phycology = algae; protozoology = protozoa; protistology = protists.',r:'slide 3',v:[['the study of','علم / دراسة']]},
+{s:'gc',t:['mcq'],q:'Contractile vacuoles in protists ..........',o:['contain materials for secretion.','maintain osmotic balance.','ingest food by phagocytosis.','carry out photosynthesis.'],a:1,w:'Contractile vacuoles maintain osmotic balance. Secretory vacuoles hold materials to secrete; phagocytic vacuoles ingest food.',r:'slide 4',v:[['osmotic balance','التوازن الأسموزي'],['ingest','يبتلع']]},
+{s:'gc',t:['neg'],q:'Protists are mainly motile by all of the following <b class="neg">EXCEPT</b> ..........',o:['cilia.','flagella.','pseudopodia.','hyphae.'],a:3,w:'Hyphae are fungal filaments, not structures for movement.',r:'slide 5',v:[['motile','متحرك'],['pseudopodia','الأقدام الكاذبة']]},
+{s:'gc',t:['mcq'],q:'When protists form a cyst, the process is called ..........',o:['budding.','binary fission.','encystment.','phagocytosis.'],a:2,w:'Forming a cyst is called encystment.',r:'slide 5',v:[['cyst','كيس (حوصلة)']]},
+{s:'gr',t:['mcq'],q:'Diatoms, dinoflagellates and Chlorophyta (green algae) are ..........',o:['algae-like (photosynthetic) protists.','protozoa.','fungus-like protists.','slime molds.'],a:0,w:'They are algae-like protists: they have chloroplasts and perform photosynthesis.',r:'slides 10 and 12',v:[['green algae','الطحالب الخضراء']]},
+{s:'gr',t:['mcq'],q:'The cell walls of diatoms often contain ..........',o:['chitin.','silica.','glucan.','keratin.'],a:1,w:'Algae-like protists often have walls with cellulose or silica (as in diatoms).',r:'slide 12',v:[['often','غالباً']]},
+{s:'gr',t:['mcq'],q:'Paramecium is a ciliate. Ciliates move with cilia and have ..........',o:['chloroplasts and silica walls.','hyphae and spores.','pseudopodia only.','pellicles and dual nuclei.'],a:3,w:'Ciliates (e.g. Paramecium) have pellicles and two nuclei.',r:'slide 13',v:[['dual','مزدوج / اثنان']]},
+{s:'gr',t:['mcq'],q:'Trypanosoma is a protozoan that moves using ..........',o:['pseudopodia.','cilia.','flagella.','hyphae.'],a:2,w:'Trypanosoma is a flagellate: it moves using flagella.',r:'slide 13',v:[['moves using','يتحرك باستخدام']]},
+{s:'gr',t:['mcq'],q:'Algae-like protists serve as .......... in aquatic ecosystems.',o:['primary producers','decomposers only','vectors','parasites of fish only'],a:0,w:'They perform photosynthesis, so they are primary producers.',r:'slide 12',v:[['primary producers','المنتجون الأوليون'],['aquatic','مائي']]},
+{s:'gr',t:['fig'],f:'protists',q:'Which cell in the figure moves the same way as Amoeba proteus?',o:['A','B','C','None of them'],a:0,w:'Cell A moves with pseudopodia, like Amoeba proteus.',r:'slide 13',v:[['the same way','بنفس الطريقة']]},
+{s:'gr',t:['fig'],f:'protists',q:'Cell B in the figure is covered with cilia. To which group of protozoa does it belong?',o:['Amoeboids','Ciliates','Flagellates','Diatoms'],a:1,w:'Cells covered with cilia are ciliates (like Paramecium).',r:'slide 13',v:[['covered with','مُغطّى بـ']]}
+]};
+LEC['14']={n:'Viruses and other acellular infectious agents',
+T:{
+ de:{n:'What viruses are and how they multiply',r:'slides 4–8',k:'Viruses need a host to replicate; they infect eukaryotes and prokaryotes (phages infect bacteria). Outside cells: inactive, cannot reproduce. Inside: use host machinery → obligate parasites. Acellular biological entities. Steps: attachment → entry → synthesis → assembly → release (lysis for nonenveloped, budding for enveloped). HIV → AIDS.'},
+ ot:{n:'Viroids, satellites and prions',r:'slides 9–11',k:'Viroids: only RNA, closed circular ssRNA, no proteins, plant diseases. Satellites: DNA or RNA in a capsid they encode, need helper viruses (mostly plant viruses). Prions: only protein; neurodegenerative diseases (scrapie, mad cow disease, insomnia).'},
+ cc:{n:'Classification, cultivation and common viruses',r:'slides 12–14',k:'ICTV classifies by nucleic acid, shape, host, capsid symmetry, envelope, dimensions. DNA (ss or ds) or RNA; linear or circular; some RNA genomes segmented. Cultivated in living tissue and eggs, not artificial media. Seen as plaques or a fall in OD from lysis. HIV, flu, rhinovirus, SARS-CoV-2, HPV (warts, cervical cancer), hepatitis (liver cancer), Mpox.'}
+},
+Q:[
+{s:'de',t:['tf'],q:'When viruses are extracellular, they are inactive and cannot reproduce.',o:TF,a:0,w:'This is true. They become active only after they enter host cells.',r:'slide 5',v:[['extracellular','خارج الخلية'],['inactive','غير نشط']]},
+{s:'de',t:['tf'],q:'Enveloped viruses are released by host cell lysis, while nonenveloped viruses are released by budding.',o:TF,a:1,w:'It is the other way round: nonenveloped viruses → lysis; enveloped viruses → budding.',r:'slide 7',v:[['released','تُطلَق'],['lysis','تحلل (انفجار) الخلية'],['budding','التبرعم']]},
+{s:'ot',t:['tf'],q:'Satellites need helper viruses that produce the replication enzymes they need.',o:TF,a:0,w:'This is true. Most satellites use plant viruses as their helper viruses.',r:'slide 10',v:[['helper','مساعد'],['replication','التضاعف']]},
+{s:'ot',t:['tf'],q:'Viroids encode many proteins and cause diseases mainly in animals.',o:TF,a:1,w:'Viroids do NOT encode any proteins, and they cause plant diseases.',r:'slide 9',v:[['encode','يُشفّر']]},
+{s:'de',t:['mcq'],q:'Viruses that infect bacteria are called ..........',o:['bacteriophages (phages).','prions.','viroids.','satellites.'],a:0,w:'Bacteriophages (phages) infect bacteria.',r:'slide 4',v:[['infect','يُصيب']]},
+{s:'de',t:['mcq'],q:'Viruses are described as obligate parasites because ..........',o:['they are made of cells.','they can synthesize their components and assemble progeny only inside host cells.','they grow on artificial media.','they make their own ATP.'],a:1,w:'Viral components are made and assembled only in host cells, so viruses are obligate parasites.',r:'slide 5',v:[['obligate parasites','طفيليات إجبارية'],['progeny','النسل (الذرية)']]},
+{s:'de',t:['neg'],q:'Viruses are called acellular biological entities. Which reason is <b class="neg">NOT TRUE</b>?',o:['They are not composed of cells.','They are made of biological materials such as protein and DNA or RNA.','They can survive and continue to exist.','They can perform all processes of life by themselves, like a cell.'],a:3,w:'A cell can perform all processes of life. Viruses cannot, which is why they are not organisms.',r:'slide 6',v:[['acellular','لا خلوي'],['entities','كيانات']]},
+{s:'de',t:['mcq'],q:'Which order shows the steps of viral multiplication?',o:['Entry → attachment → assembly → synthesis → release','Attachment → entry → synthesis → assembly → release','Synthesis → attachment → entry → release → assembly','Release → assembly → synthesis → entry → attachment'],a:1,w:'Attachment (adsorption) → entry → synthesis of proteins and nucleic acids → assembly → release.',r:'slide 7',v:[['order','ترتيب'],['attachment','الالتصاق']]},
+{s:'de',t:['mcq'],q:'HIV attacks the immune system and results in the disease ..........',o:['COVID-19.','the common cold.','AIDS.','mad cow disease.'],a:2,w:'HIV causes AIDS (Acquired Immunodeficiency Syndrome).',r:'slide 8',v:[['immune system','الجهاز المناعي']]},
+{s:'ot',t:['mcq'],q:'Viroids are infectious agents that consist only of ..........',o:['protein.','closed, circular, single-stranded RNA.','DNA inside a capsid.','lipids.'],a:1,w:'Viroids are only RNA: closed, circular ssRNA.',r:'slide 9',v:[['consist of','تتكون من'],['single-stranded','أحادي السلسلة']]},
+{s:'ot',t:['mcq'],q:'Prions are infectious entities made only of .........., and they cause neurodegenerative diseases such as mad cow disease.',o:['RNA','DNA','protein','lipids'],a:2,w:'Prions are proteinaceous: made of only protein.',r:'slide 11',v:[['neurodegenerative','تنكّسي عصبي']]},
+{s:'cc',t:['mcq'],q:'Viruses are cultivated in the laboratory ..........',o:['on artificial media, like bacteria.','in living tissue such as animal tissue, plant tissue and eggs.','in distilled water.','on dry glass slides.'],a:1,w:'Viruses cannot grow on artificial media; they need living tissue or eggs.',r:'slide 13',v:[['cultivated','تُزرع'],['artificial media','أوساط صناعية']]},
+{s:'cc',t:['mcq'],q:'Human papillomavirus (HPV) causes ..........',o:['liver cancer.','the common cold.','Mpox.','warts and cervical cancer.'],a:3,w:'HPV causes warts and cervical cancer. Hepatitis viruses lead to liver cancer.',r:'slide 14',v:[['warts','الثآليل'],['cervical cancer','سرطان عنق الرحم']]},
+{s:'de',t:['fig'],f:'release',q:'The figure shows two ways new viruses leave a host cell. Method A, where the cell bursts open, is used by ..........',o:['enveloped viruses.','nonenveloped viruses.','prions.','viroids.'],a:1,w:'Host cell lysis (bursting) releases nonenveloped viruses. Method B, budding, releases enveloped viruses.',r:'slide 7',v:[['bursts open','تنفجر'],['leave','تغادر']]},
+{s:'cc',t:['fig'],f:'odgraph',q:'Phages were added to a bacterial culture. The graph shows the optical density (OD) of the culture over time. Why does the OD decrease?',o:['The bacterial cells grow faster.','The phages make the medium cloudier.','Bacterial cells lyse as the phages replicate.','The culture is in the log phase.'],a:2,w:'More phages → more bacterial cells lyse → the culture becomes clearer, so OD decreases.',r:'slide 13',v:[['optical density','الكثافة الضوئية'],['decrease','ينخفض']]}
+]};
+
+LEC['15']={n:'Microbial nutrition',
+T:{
+ nu:{n:'Nutrients: organic, inorganic, macro and micro',r:'slides 3–5',k:'Nutrients are used for growth, anabolism (building) and catabolism (breaking down, releasing energy). Organic (C and H, e.g. methane, lipids) vs inorganic (e.g. H₂O, CaCO₃, CO₂). Macronutrients: C, H, N, O, P, S, K, Ca, Mg, Fe (large amounts, biomolecules, divalent cations). Micronutrients: Mn, Zn, Co, Ni, Mo, Cu (small amounts, enzyme co-factors).'},
+ el:{n:'Carbon, oxygen, hydrogen, nitrogen, phosphorus and sulphur',r:'slides 7–11',k:'Carbon: backbone of organic material, 50% dry weight. Oxygen: 20% of the atmosphere, part of macromolecules and salts. Hydrogen: H bonds, energy in redox, pH. Nitrogen: 79% of the atmosphere (N₂), in nucleic acids, proteins, ATP. Phosphorus (PO₄³⁻): DNA/RNA, ATP. Sulphur: vitamins, cysteine, methionine, S–S bonds.'},
+ gf:{n:'Growth factors',r:'slide 12',k:'Organic compounds needed in very small amounts that the cell cannot make: amino acids, purines and pyrimidines, vitamins.'},
+ nt:{n:'Nutritional types',r:'slides 13–17',k:'Defined by carbon, energy and electron source. Phototrophs: light; chemotrophs: oxidation of compounds. Lithotrophs: reduced inorganic electrons; organotrophs: organic electrons. Autotrophs: CO₂; heterotrophs: organic molecules from other organisms.'}
+},
+Q:[
+{s:'nu',t:['tf'],q:'Water (H₂O), calcium carbonate (CaCO₃) and carbon dioxide (CO₂) are examples of inorganic nutrients.',o:TF,a:0,w:'This is true. Organic nutrients contain carbon and hydrogen atoms, e.g. methane, lipids, carbohydrates, proteins.',r:'slide 3',v:[['inorganic','غير عضوي']]},
+{s:'el',t:['tf'],q:'Carbon is the backbone of all organic material in the cell and makes up about 50% of its dry weight.',o:TF,a:0,w:'This is true.',r:'slide 7',v:[['backbone','العمود الفقري (الأساس)'],['dry weight','الوزن الجاف']]},
+{s:'el',t:['tf','num'],q:'Oxygen makes up about 79% of Earth’s atmosphere.',o:TF,a:1,w:'Oxygen is about 20% of the atmosphere. Nitrogen gas (N₂) is about 79%.',r:'slides 7 and 9',v:[['atmosphere','الغلاف الجوي'],['makes up','يُشكّل']]},
+{s:'nt',t:['tf'],q:'Lithotrophs use organic molecules as their electron source.',o:TF,a:1,w:'Lithotrophs use REDUCED INORGANIC molecules. Organotrophs use organic molecules.',r:'slide 14',v:[['electron source','مصدر الإلكترونات']]},
+{s:'nu',t:['blank'],q:'Building macromolecules from smaller precursors is called .........., while breaking them down with the release of energy is called ..........',o:['catabolism / anabolism','anabolism / catabolism','osmosis / diffusion','fermentation / respiration'],a:1,w:'Anabolism builds; catabolism breaks down and releases energy.',r:'slide 3',v:[['precursors','سلائف (مواد أولية)'],['release','إطلاق']]},
+{s:'nu',t:['neg'],q:'All of the following are macronutrients <b class="neg">EXCEPT</b> ..........',o:['carbon (C).','nitrogen (N).','phosphorus (P).','zinc (Zn).'],a:3,w:'Zinc is a micronutrient (trace element). Remember: “Manal and Zainab cook nice machboos and cupcake” = Mn, Zn, Co, Ni, Mo, Cu.',r:'slide 4',v:[['macronutrients','المغذيات الكبرى'],['trace elements','العناصر النادرة']]},
+{s:'nu',t:['mcq'],q:'Micronutrients are required in relatively small amounts mainly as ..........',o:['the backbone of all organic material.','the main reservoir of nitrogen.','co-elements or co-factors for enzymes.','a source of light energy.'],a:2,w:'Micronutrients act as co-factors for enzymes and help stabilize proteins.',r:'slide 5',v:[['required','مطلوب'],['co-factors','عوامل مساعدة']]},
+{s:'el',t:['mcq'],q:'Sulphur helps stabilize proteins by forming .........., and it is part of amino acids such as cysteine and methionine.',o:['hydrogen bonds','disulphide bonds (S–S)','peptidoglycan','phosphate bonds'],a:1,w:'Sulphur forms disulphide (S–S) bonds that stabilize proteins.',r:'slide 11',v:[['stabilize','يُثبّت']]},
+{s:'el',t:['mcq'],q:'Phosphorus is often used by cells in the form of .........., and it is important for energy transfer (AMP, ADP, ATP).',o:['nitrogen gas (N₂)','inorganic phosphate (PO₄³⁻)','hydrogen sulphide (H₂S)','methane (CH₄)'],a:1,w:'Phosphorus is taken as inorganic phosphate (PO₄³⁻), found in rocks and oceanic minerals.',r:'slide 10',v:[['energy transfer','نقل الطاقة']]},
+{s:'gf',t:['mcq'],q:'Growth factors are organic compounds required in very small quantities that ..........',o:['cannot be synthesised by the cell, so they must be obtained from the environment.','are made in large amounts by every cell.','are always inorganic.','are needed only by viruses.'],a:0,w:'Growth factors cannot be made by the microorganism, so they must come from the environment.',r:'slide 12',v:[['synthesised','يُصنَّع'],['obtained','يُحصل عليه']]},
+{s:'gf',t:['neg'],q:'The three main types of growth factors are all of the following <b class="neg">EXCEPT</b> ..........',o:['amino acids.','purines and pyrimidines.','vitamins.','calcium carbonate.'],a:3,w:'The three types are amino acids, purines and pyrimidines, and vitamins. Calcium carbonate is inorganic.',r:'slide 12',v:[['main types','الأنواع الرئيسية']]},
+{s:'nt',t:['mcq'],q:'Phototrophy and chemotrophy describe the microorganism’s ..........',o:['carbon source.','energy source.','electron source.','oxygen requirement.'],a:1,w:'Photo-/chemotrophy = energy source. Litho-/organotrophy = electron source. Auto-/heterotrophy = carbon source.',r:'slide 17',v:[['describe','تصف']]},
+{s:'nt',t:['mcq'],q:'Nutritional types are defined by three main parameters. They are the microorganism’s ..........',o:['size, shape and colour.','carbon source, energy source and electron source.','oxygen, pH and temperature.','DNA, RNA and protein.'],a:1,w:'Carbon source, energy source and electron source.',r:'slide 13',v:[['parameters','معايير']]},
+{s:'nt',t:['fig'],f:'ntype1',q:'The card describes a microorganism. What is its nutritional type?',o:['Chemoorganoheterotroph','Photolithoautotroph','Photoorganoheterotroph','Chemolithoautotroph'],a:1,w:'Light → photo; reduced inorganic electrons → litho; CO₂ → autotroph = photolithoautotroph.',r:'slides 14–15',v:[['card','بطاقة']]},
+{s:'nt',t:['fig'],f:'ntype2',q:'The card describes another microorganism. What is its nutritional type?',o:['Photolithoautotroph','Chemolithoautotroph','Chemoorganoheterotroph','Photoorganoheterotroph'],a:2,w:'Oxidation of compounds → chemo; organic electrons → organo; organic carbon → heterotroph = chemoorganoheterotroph.',r:'slides 14–15',v:[['oxidation','الأكسدة']]}
+]};
+
+LEC['16']={n:'Uptake of nutrients',
+T:{
+ pa:{n:'Passive uptake: osmosis, simple and facilitated diffusion',r:'slides 5–8',k:'The plasma membrane is a selective permeability barrier. Osmosis: water moves from low solute (high water) to high solute (low water). Simple diffusion: small molecules (glycerol, H₂O, O₂, CO₂), high → low, no energy. Facilitated diffusion: no energy, but needs carriers (more efficient, specific) or channels (pores, less specific); e.g. aquaporins.'},
+ ac:{n:'Active transport',r:'slides 9–14',k:'Low → high (against the gradient) with carrier proteins and energy. Primary: ATP hydrolysis directly, one molecule (uniport), ABC transporters. Secondary: ion/proton gradients, co-transporters: antiporters (opposite directions), symporters (same direction), e.g. lactose permease (lactose + H⁺). Group translocation: phosphorylation while crossing, PTS, energy from PEP.'}
+},
+Q:[
+{s:'pa',t:['tf'],q:'Osmosis is the movement of water from a region of low solute concentration to a region of high solute concentration.',o:TF,a:0,w:'This is true. Low solute = high water concentration; water moves toward the higher solute concentration.',r:'slide 5',v:[['solute','مُذاب'],['concentration','تركيز']]},
+{s:'pa',t:['tf'],q:'Simple (passive) diffusion needs energy and moves molecules from low to high concentration.',o:TF,a:1,w:'Simple diffusion needs NO energy and moves molecules from HIGH to LOW concentration.',r:'slide 6',v:[['needs energy','يحتاج طاقة']]},
+{s:'pa',t:['tf'],q:'Channels are more efficient and more specific than carriers.',o:TF,a:1,w:'Carriers are more efficient and more specific. Channels form pores and are less specific.',r:'slide 7',v:[['efficient','كفء'],['specific','متخصص']]},
+{s:'ac',t:['tf'],q:'In group translocation, the molecule is chemically modified by phosphorylation as it crosses the membrane.',o:TF,a:0,w:'This is true. A well-studied example is the PTS (phosphotransferase system) in many bacteria.',r:'slide 12',v:[['chemically modified','مُعدّل كيميائياً'],['crosses','يعبر']]},
+{s:'pa',t:['mcq'],q:'Which molecules can cross the membrane by simple (passive) diffusion?',o:['Large proteins','Lactose together with a proton','Small molecules such as glycerol, H₂O, O₂ and CO₂','Phosphorylated sugars'],a:2,w:'Small molecules like glycerol, water, O₂ and CO₂ pass without energy.',r:'slide 6',v:[['small molecules','جزيئات صغيرة']]},
+{s:'pa',t:['mcq'],q:'Facilitated diffusion is similar to passive diffusion, BUT it ..........',o:['needs ATP.','requires specific carrier or channel proteins.','moves molecules against the gradient.','chemically modifies the molecule.'],a:1,w:'Facilitated diffusion needs no energy, but it needs specific proteins (carriers or channels).',r:'slide 7',v:[['similar to','مشابه لـ'],['requires','يتطلب']]},
+{s:'pa',t:['mcq'],q:'Aquaporins are ..........',o:['channel proteins that transport water.','ABC transporters.','symporters for lactose.','enzymes that digest proteins.'],a:0,w:'Aquaporins are an example of facilitated diffusion: channel proteins for water.',r:'slide 7',v:[['transport','ينقل']]},
+{s:'ac',t:['mcq'],q:'Active transport moves molecules ..........',o:['from high to low concentration without energy.','only by osmosis.','only through channels.','from low to high concentration, using metabolic energy.'],a:3,w:'Active transport moves molecules against the concentration gradient and uses energy from ATP directly or indirectly.',r:'slide 9',v:[['against','عكس'],['metabolic energy','طاقة أيضية']]},
+{s:'ac',t:['mcq'],q:'Primary active transporters, such as ABC transporters, use energy from ..........',o:['ATP hydrolysis directly.','a proton gradient.','PEP.','light.'],a:0,w:'Primary transporters use ATP hydrolysis directly and move one molecule (uniport).',r:'slide 10',v:[['hydrolysis','التحلل المائي'],['directly','مباشرةً']]},
+{s:'ac',t:['neg'],q:'Which of the following is <b class="neg">NOT</b> one of the three types of active transport?',o:['Primary active transport','Secondary active transport','Group translocation','Facilitated diffusion'],a:3,w:'Facilitated diffusion is passive (no energy).',r:'slide 9',v:[['types','أنواع']]},
+{s:'ac',t:['mcq'],q:'Co-transporters that move two molecules in opposite directions are called ..........',o:['uniporters.','symporters.','antiporters.','channels.'],a:2,w:'Antiporters: opposite directions. Symporters: same direction.',r:'slide 11',v:[['opposite directions','اتجاهات متعاكسة']]},
+{s:'ac',t:['mcq'],q:'Lactose permease in E. coli is a .......... that moves lactose into the cell at the same time as a proton (H⁺) enters.',o:['antiporter','symporter','uniporter','channel'],a:1,w:'Lactose and H⁺ move in the same direction, so it is a symporter (secondary active transport).',r:'slide 11',v:[['at the same time','في نفس الوقت']]},
+{s:'ac',t:['mcq'],q:'The energy source in group translocation is a high-energy molecule such as ..........',o:['glucose.','oxygen.','phosphoenolpyruvate (PEP).','water.'],a:2,w:'PEP gives the phosphate and the energy in the PTS.',r:'slide 12',v:[['high-energy','عالي الطاقة']]},
+{s:'ac',t:['fig'],f:'transport',q:'Which panel in the figure shows primary active transport?',o:['A','B','C','D'],a:2,w:'Panel C: one molecule moves from low to high concentration using ATP directly (ATP → ADP + P).',r:'slide 10',v:[['panel','لوحة / جزء من الشكل']]},
+{s:'pa',t:['fig'],f:'transport',q:'In panel B of the figure, a carrier protein moves molecules from high to low concentration without energy. This is ..........',o:['simple diffusion.','facilitated diffusion.','group translocation.','secondary active transport.'],a:1,w:'High → low with a carrier and no energy = facilitated diffusion. Panel A (no protein) is simple diffusion.',r:'slides 7–8',v:[['without','بدون']]}
+]};
+
+LEC['17']={n:'Microbial growth',
+T:{
+ gc:{n:'Growth, batch and continuous culture',r:'slides 3–6',k:'Growth = increase in cell components and size, or in cell number (budding, binary fission); microbiologists study population growth. Batch: closed, nutrients run out, wastes build up, gives the growth curve. Continuous: open, nutrients added and wastes removed, e.g. chemostat.'},
+ ph:{n:'The five phases of the growth curve',r:'slides 5–13',k:'y-axis = log number of viable cells. Lag: no increase in number or mass; new RNA, DNA, enzymes. Log: exponential, constant maximal rate, 2ⁿ cells after n generations, most uniform. Stationary: horizontal, growth = death, about 10⁹/ml. Death: exponential decrease; VBNC or programmed cell death. Long-term stationary: numbers fluctuate.'},
+ me:{n:'Measuring growth: cell number and cell mass',r:'slides 14–31',k:'Direct counts (live + dead): counting chamber (Petroff-Hausser), electronic counters (Coulter). Viable counts: pour or spread plates, CFUs, 25–250 countable, TNTC above 250; serial dilutions; CFU/mL = colonies ÷ volume plated × dilution factor; membrane filtration for low loads. Cell mass: dry weight (molds), spectrophotometry (OD, directly proportional to biomass), metabolic products (protein, ATP, chlorophyll).'}
+},
+Q:[
+{s:'gc',t:['tf'],q:'Microbiologists are usually more interested in the growth of individual cells than in population growth.',o:TF,a:1,w:'Microbiologists are typically interested in POPULATION growth.',r:'slide 3',v:[['individual','فردي'],['population','المجتمع (العشيرة)']]},
+{s:'gc',t:['tf'],q:'A chemostat is an example of a continuous culture, an open system used in industrial microbiology.',o:TF,a:0,w:'This is true. Nutrients are added and waste products are removed continuously.',r:'slide 6',v:[['open system','نظام مفتوح'],['industrial','صناعي']]},
+{s:'ph',t:['tf'],q:'In the death phase, just as in the log phase, the number of viable cells changes exponentially.',o:TF,a:0,w:'This is true. In the death phase, viable cells DECREASE exponentially.',r:'slide 12',v:[['viable','حيّ (قادر على النمو)'],['exponentially','أُسّياً']]},
+{s:'gc',t:['mcq'],q:'A batch culture is ..........',o:['a closed system, where nutrients become limited and waste products accumulate.','an open system with nutrients added continuously.','a chemostat.','a culture that has no growth curve.'],a:0,w:'Batch = closed system; the growth curve is based on batch cultures.',r:'slide 6',v:[['closed system','نظام مغلق'],['accumulate','تتراكم']]},
+{s:'ph',t:['mcq'],q:'During the lag phase ..........',o:['cell number increases exponentially.','there is no increase in cell number or mass, but new components such as RNA, DNA and enzymes are made.','growth and death occur at the same rate.','viable cells decrease exponentially.'],a:1,w:'Lag phase: no growth yet; the cells prepare by making new components.',r:'slide 8',v:[['components','مكوّنات']]},
+{s:'ph',t:['num'],q:'In the log phase, one bacterial cell goes through 5 generations. How many cells are there now?',o:['10','25','32','64'],a:2,w:'After n generations the number is 2ⁿ: 2⁵ = 32.',r:'slide 9',v:[['generations','أجيال']]},
+{s:'ph',t:['mcq'],q:'In bacteria, the stationary phase is usually reached when the population density is about ..........',o:['10⁹/ml.','10³/ml.','10⁶/ml.','10¹²/ml.'],a:0,w:'About 10⁹ cells/ml, because of nutrient deprivation, toxic products and low oxygen.',r:'slide 11',v:[['density','كثافة'],['reached','يُوصل إليه']]},
+{s:'ph',t:['mcq'],q:'Cells in the death phase that remain viable but cannot grow are described as ..........',o:['TNTC.','CFU.','PTS.','VBNC (viable but nonculturable).'],a:3,w:'VBNC is one of the two hypotheses for death; the other is programmed cell death.',r:'slide 12',v:[['remain','تبقى']]},
+{s:'me',t:['neg'],q:'Which statement about the counting chamber (Petroff-Hausser) is <b class="neg">NOT TRUE</b>?',o:['It is relatively quick, inexpensive and easy.','It needs a large, evenly dispersed cell population.','It can distinguish between live and dead cells.','It is a direct (total) cell count.'],a:2,w:'A counting chamber CANNOT tell live from dead cells.',r:'slide 17',v:[['distinguish','يُميّز'],['evenly dispersed','موزّع بالتساوي']]},
+{s:'me',t:['num'],q:'A plate has 300 colonies. How should you report it?',o:['It is in the acceptable range.','It is too numerous to count (TNTC).','It is not accurate because it is below 25.','It is a direct count.'],a:1,w:'25 to 250 CFUs is countable; more than 250 is TNTC.',r:'slide 21',v:[['too numerous','كثير جداً']]},
+{s:'me',t:['num'],q:'You dilute a sample 1:1,000, plate 0.1 mL, and count 120 colonies. What is the number of CFUs/mL in the original sample?',o:['1.2 × 10⁴','1.2 × 10⁵','1.2 × 10⁶','1.2 × 10⁷'],a:2,w:'CFU/mL = colonies ÷ volume plated × dilution factor = 120 ÷ 0.1 × 1,000 = 1,200,000 = 1.2 × 10⁶.',r:'slide 23',v:[['dilute','يُخفّف'],['original sample','العيّنة الأصلية']]},
+{s:'me',t:['mcq'],q:'The membrane filtration method is especially useful for ..........',o:['counting blood cells.','aquatic samples with a smaller microbial load.','measuring the dry weight of molds.','counting viruses.'],a:1,w:'Membrane filtration traps the organisms from water samples that have few microbes.',r:'slide 24',v:[['aquatic','مائي'],['microbial load','الحمل الميكروبي']]},
+{s:'me',t:['mcq'],q:'In spectrophotometry, the amount of light scattered is .......... proportional to cell biomass.',o:['directly','inversely','not','randomly'],a:0,w:'Scattering is directly proportional to biomass and indirectly related to cell number.',r:'slide 30',v:[['scattered','مُشتّت'],['proportional','متناسب']]},
+{s:'ph',t:['fig'],f:'growth',q:'In the growth curve, which number shows the phase where the growth rate is constant and maximal?',o:['1','2','3','4'],a:1,w:'Phase 2 is the log (exponential) phase.',r:'slides 9–10',v:[['constant','ثابت'],['maximal','أقصى']]},
+{s:'ph',t:['fig'],f:'growth',q:'In the growth curve, phase 3 is horizontal. Why?',o:['The cells are making new enzymes before they divide.','The number of viable cells fluctuates.','Growth and death occur at the same rate.','The cells divide exponentially.'],a:2,w:'Phase 3 is the stationary phase: growth = death, so there is no net growth.',r:'slide 11',v:[['horizontal','أفقي'],['net growth','صافي النمو']]}
+]};
+
+LEC['18']={n:'Introduction to metabolism',
+T:{
+ me:{n:'Metabolism: catabolism and anabolism',r:'slides 2–5',k:'Metabolism = sum of all chemical and biochemical reactions in a cell. Catabolism breaks down macromolecules, releases energy (exergonic). Anabolism builds macromolecules, uses energy (endergonic). Cells need building blocks + ATP for chemical, mechanical and transport work.'},
+ en:{n:'Enzymes: definition, naming and composition',r:'slides 6–9',k:'Enzymes = highly specific biocatalysts. A catalyst speeds a reaction without being consumed. Usually substrate -ose → enzyme -ase (sucrose → sucrase), but not always (starch → amylase). Most are proteins, some RNA, protein + RNA = ribozymes. Apoenzyme + co-factor = holoenzyme. Strongly attached co-factor = prosthetic group; loosely attached = co-enzyme.'},
+ ac:{n:'How enzymes work and what affects them',r:'slides 10–17',k:'Substrate binds the active site; induced fit; enzymes lower activation energy. More substrate → faster, until saturation. Optimal pH and temperature; high temperature → denaturation. Competitive inhibition: inhibitor in the active site (sulfanilamide vs PABA). Non-competitive: binds another site and changes shape (heavy metals such as mercury).'}
+},
+Q:[
+{s:'me',t:['tf'],q:'Metabolism is the sum of all chemical and biochemical reactions occurring in a cell.',o:TF,a:0,w:'This is true. It has two stages: catabolism and anabolism.',r:'slide 5',v:[['sum','مجموع']]},
+{s:'en',t:['tf'],q:'A catalyst increases the rate of a chemical reaction and is consumed by the reaction.',o:TF,a:1,w:'A catalyst is NOT consumed or changed by the reaction.',r:'slide 7',v:[['consumed','يُستهلك'],['rate','معدّل / سرعة']]},
+{s:'en',t:['tf'],q:'If a co-factor is strongly attached to an apoenzyme, it is called a prosthetic group; if it is loosely attached, it is called a co-enzyme.',o:TF,a:0,w:'This is true.',r:'slide 9',v:[['strongly attached','مرتبط بقوة'],['loosely','بشكل غير محكم']]},
+{s:'ac',t:['tf'],q:'Enzymes speed up chemical reactions by increasing the activation energy.',o:TF,a:1,w:'Enzymes DECREASE the activation energy.',r:'slide 12',v:[['activation energy','طاقة التنشيط']]},
+{s:'me',t:['blank'],q:'Catabolic reactions .......... energy and are called .......... reactions.',o:['consume / endergonic','release / exergonic','release / endergonic','consume / exergonic'],a:1,w:'Catabolism releases energy (exergonic). Anabolism uses energy (endergonic).',r:'slide 5',v:[['release','تُطلق'],['consume','تستهلك']]},
+{s:'en',t:['mcq'],q:'Following the usual naming rule, the enzyme that acts on sucrose is called ..........',o:['sucrose.','lactase.','sucrase.','amylase.'],a:2,w:'Substrate name ending -ose → enzyme name ending -ase: sucrose → sucrase.',r:'slide 7',v:[['naming','تسمية'],['acts on','يعمل على']]},
+{s:'en',t:['neg'],q:'Which enzyme name is <b class="neg">NOT</b> made from its substrate’s name?',o:['Sucrase (substrate: sucrose)','Lactase (substrate: lactose)','Amylase (substrate: starch)','All of them follow the rule'],a:2,w:'Starch → amylase does not follow the -ose → -ase rule. That is why the slide says “usually, but not always”.',r:'slide 7',v:[['substrate','مادة التفاعل (الركيزة)']]},
+{s:'en',t:['mcq'],q:'Enzymes that are a mixture of protein and RNA are called ..........',o:['apoenzymes.','ribozymes.','holoenzymes.','co-factors.'],a:1,w:'Ribozymes contain protein and RNA.',r:'slide 8',v:[['mixture','خليط']]},
+{s:'en',t:['mcq'],q:'The complete enzyme, containing the apoenzyme and the co-factor, is called the ..........',o:['apoenzyme.','prosthetic group.','substrate.','holoenzyme.'],a:3,w:'Apoenzyme (protein part) + co-factor (non-protein part) = holoenzyme.',r:'slide 8',v:[['complete','كامل']]},
+{s:'ac',t:['mcq'],q:'The location on the enzyme to which the substrate binds is called the ..........',o:['active site.','prosthetic group.','co-factor.','apoenzyme.'],a:0,w:'The substrate binds at the active site.',r:'slide 10',v:[['binds','يرتبط']]},
+{s:'ac',t:['mcq'],q:'The induced fit model says that ..........',o:['the enzyme is used up in the reaction.','the substrate becomes the enzyme.','the enzyme changes shape when it binds its substrate.','enzymes raise the activation energy.'],a:2,w:'The enzyme changes shape to accommodate the substrate.',r:'slide 11',v:[['changes shape','يغيّر شكله'],['accommodate','يستوعب']]},
+{s:'ac',t:['mcq'],q:'A significant increase in temperature above the optimum can cause ..........',o:['more substrate binding.','enzyme denaturation and loss of activity.','a lower activation energy.','the enzyme to become a co-factor.'],a:1,w:'High temperatures denature the enzyme: its structure changes and it loses activity.',r:'slide 15',v:[['denaturation','تمسّخ (تغيّر طبيعة البروتين)'],['optimum','الأمثل']]},
+{s:'ac',t:['mcq'],q:'Sulfanilamide competes with PABA for the active site of dihydropteroate synthase. This is an example of ..........',o:['non-competitive inhibition.','competitive inhibition.','denaturation.','saturation.'],a:1,w:'The inhibitor and the substrate race for the same active site = competitive inhibition.',r:'slide 16',v:[['competes','يتنافس'],['inhibition','تثبيط']]},
+{s:'ac',t:['fig'],f:'satcurve',q:'In the graph, why does the rate stop increasing at point Y when more substrate is added?',o:['The enzyme is denatured.','The inhibitor has left the enzyme.','The pH is optimal.','All enzyme molecules are saturated with substrate.'],a:3,w:'At high substrate concentration all enzyme molecules are busy (saturated), so the rate approaches a constant maximum (Vmax).',r:'slide 13',v:[['saturated','مُشبَع'],['approaches','يقترب من']]},
+{s:'ac',t:['fig'],f:'noncomp',q:'In the figure, the inhibitor binds to a site other than the active site and changes the enzyme’s shape. This is .......... ; an example is ..........',o:['competitive inhibition / sulfanilamide','non-competitive inhibition / heavy metals such as mercury','competitive inhibition / mercury','non-competitive inhibition / PABA'],a:1,w:'Binding to another site and changing the shape = non-competitive inhibition, e.g. mercury.',r:'slide 17',v:[['other than','غير'],['heavy metals','المعادن الثقيلة']]}
+]};
+LEC['19']={n:'Glycolytic pathways and oxidative phosphorylation',
+T:{
+ at:{n:'ATP and amphibolic pathways',r:'slides 2–6',k:'ATP is the energy currency; it links exergonic and endergonic reactions. Work: chemical, transport, mechanical. Glycolysis and the TCA cycle are amphibolic (catabolism AND anabolism). NADH and FADH₂ go to the ETC to make more ATP.'},
+ gl:{n:'Glycolysis and the TCA cycle',r:'slides 7–9',k:'Glycolysis (Embden-Meyerhof): with or without O₂; 6C stage uses 2 ATP, 3C stage makes 4 ATP → net 2 ATP; products 2 pyruvate, 2 ATP, 2 NADH. Link reaction: 2 pyruvate → 2 acetyl-CoA + 2 NADH + 2 CO₂. TCA (only with O₂), per acetyl-CoA: 1 ATP (GTP), 3 NADH, 1 FADH₂, 2 CO₂.'},
+ et:{n:'ETC, oxidative phosphorylation and chemiosmosis',r:'slides 10–15',k:'Substrate-level phosphorylation: phosphate from a high-energy compound (e.g. PEP) to ADP. Oxidative phosphorylation: NADH/FADH₂ → ETC. Carriers: FeS, ubiquinone (CoQ), cytochromes; final acceptor O₂ (aerobic). ETC in inner mitochondrial membrane (eukaryotes) or plasma membrane (prokaryotes). H⁺ pumped → PMF → ATP synthase. 32–38 ATP per glucose.'}
+},
+Q:[
+{s:'at',t:['tf'],q:'ATP serves as a link between exergonic and endergonic reactions.',o:TF,a:0,w:'This is true. Energy released by one reaction is coupled to another (anabolic) reaction through ATP.',r:'slide 3',v:[['link','رابط'],['coupled','مقترن']]},
+{s:'gl',t:['tf'],q:'Glycolysis functions only in the presence of oxygen.',o:TF,a:1,w:'Glycolysis functions in the presence OR absence of oxygen.',r:'slide 7',v:[['presence','وجود'],['absence','غياب']]},
+{s:'gl',t:['tf'],q:'The TCA cycle is active only in the absence of oxygen.',o:TF,a:1,w:'The TCA cycle is active ONLY in the PRESENCE of oxygen.',r:'slide 9',v:[['active','نشط']]},
+{s:'et',t:['tf'],q:'The proton motive force (PMF) drives ATP synthase to produce ATP; this is the basis of the chemiosmotic theory.',o:TF,a:0,w:'This is true.',r:'slides 13 and 15',v:[['drives','يدفع / يُشغّل'],['basis','أساس']]},
+{s:'at',t:['neg'],q:'Cells use energy to perform three forms of work. Which is <b class="neg">NOT</b> one of them?',o:['Chemical work','Transport work','Mechanical work','Genetic work'],a:3,w:'The three forms are chemical (synthesis), transport (uptake, ion balance) and mechanical (motility).',r:'slide 3',v:[['forms','أشكال']]},
+{s:'at',t:['mcq'],q:'Glycolysis and the TCA cycle are called amphibolic pathways because ..........',o:['they happen only without oxygen.','they function in both catabolism and anabolism.','they only build molecules.','they happen only in viruses.'],a:1,w:'Amphibolic = works in catabolism AND anabolism.',r:'slide 4',v:[['pathways','مسارات'],['both','كلا']]},
+{s:'gl',t:['num'],q:'In glycolysis, 2 ATP are used in the 6C stage and 4 ATP are made in the 3C stage. What is the net gain?',o:['2 ATP','4 ATP','6 ATP','36 ATP'],a:0,w:'−2 + 4 = 2 ATP net.',r:'slide 8',v:[['net','صافي']]},
+{s:'gl',t:['neg'],q:'All of the following are products of glycolysis (per glucose) <b class="neg">EXCEPT</b> ..........',o:['2 pyruvate.','2 ATP.','2 NADH.','2 FADH₂.'],a:3,w:'FADH₂ comes from the TCA cycle, not glycolysis.',r:'slides 8–9',v:[['products','نواتج']]},
+{s:'gl',t:['num'],q:'For EACH molecule of acetyl-CoA that enters the TCA cycle, the cycle produces ..........',o:['2 ATP, 2 NADH and 2 pyruvate.','36 ATP.','1 ATP (from GTP), 3 NADH, 1 FADH₂ and 2 CO₂.','1 NADH only.'],a:2,w:'Per acetyl-CoA: 1 ATP (GTP), 3 NADH, 1 FADH₂, 2 CO₂. Double it for one glucose.',r:'slide 9',v:[['each','كل']]},
+{s:'et',t:['mcq'],q:'In prokaryotes, the electron transport chain is found in the ..........',o:['inner mitochondrial membrane.','plasma membrane.','nucleolus.','cell wall.'],a:1,w:'Prokaryotes have no mitochondria: their ETC is in the plasma membrane.',r:'slide 12',v:[['found in','موجود في']]},
+{s:'et',t:['mcq'],q:'In aerobic respiration, the final electron acceptor is ..........',o:['pyruvate.','FeS.','ubiquinone (CoQ).','oxygen.'],a:3,w:'FeS, CoQ and cytochromes are ETC carriers; oxygen is the final acceptor in aerobic respiration.',r:'slide 12',v:[['final electron acceptor','المستقبل النهائي للإلكترونات']]},
+{s:'et',t:['mcq'],q:'Substrate-level phosphorylation is ..........',o:['ATP made by ATP synthase using a proton gradient.','ATP made by transferring phosphate from a high-energy compound (e.g. PEP) to ADP.','ATP made from light energy.','the pumping of protons.'],a:1,w:'It is the direct method: phosphate goes from a high-energy phosphorylated compound to ADP.',r:'slides 11 and 15',v:[['transferring','نقل']]},
+{s:'et',t:['blank'],q:'In eukaryotes, as electrons move through the ETC, protons (H⁺) are pumped from the .......... into the ..........',o:['intermembrane space / matrix','cytoplasm / nucleus','mitochondrial matrix / intermembrane space','stroma / thylakoid'],a:2,w:'From the matrix into the intermembrane space. This creates the proton motive force.',r:'slide 13',v:[['pumped','تُضخّ']]},
+{s:'et',t:['num'],q:'The total ATP produced per glucose molecule varies between ..........',o:['2 and 4.','10 and 20.','32 and 38.','50 and 60.'],a:2,w:'32 to 38 ATP, depending on the microorganism and its need for energy.',r:'slide 14',v:[['varies','يختلف']]},
+{s:'et',t:['fig'],f:'etc',q:'In the figure of the membrane, what does structure X do?',o:['It pumps electrons into the matrix.','It uses the flow of protons (PMF) to make ATP from ADP and phosphate.','It accepts electrons as the final acceptor.','It breaks glucose into pyruvate.'],a:1,w:'X is ATP synthase: protons flow back through it, and it phosphorylates ADP to ATP.',r:'slide 13',v:[['flow','تدفق']]}
+]};
+
+LEC['20']={n:'Fermentation and other metabolic pathways',
+T:{
+ ea:{n:'Electron acceptors and fermentation',r:'slides 2–7',k:'O₂ as acceptor = aerobic respiration. Nitrate, sulphate, sulphur, CO₂, some metals = anaerobic respiration. Organic acceptor (e.g. pyruvate) = fermentation: glucose partly oxidized, ATP by substrate-level phosphorylation, NADH → NAD⁺ so G3P can be oxidized and glycolysis continues. Three fates of pyruvate: lactate, acetyl-CoA (aerobic), ethanol.'},
+ ty:{n:'Types of fermentation and applications',r:'slides 6–10',k:'Alcoholic (fungi, protists, some bacteria): ethanol + CO₂, bread rises. Lactic acid (Bacillus, Chlorella, water molds, skeletal muscle; LAB → yogurt, pickles). Homolactic: almost all pyruvate → lactate (lactate dehydrogenase). Heterolactic: lactate + other compounds, maybe CO₂ and ethanol. Complex (Enterobacteriaceae): mixed acids; butanediol. Applications: Swiss cheese, cheddar, wine, beer, acetone, vinegar.'},
+ ar:{n:'Anaerobic respiration and photosynthesis',r:'slides 11–14',k:'Anaerobic respiration: final acceptor an inorganic molecule other than O₂ (nitrate, sulphate, CO₂); different ETC; some tolerate O₂, some are killed by it. Photosynthesis: anabolic, fixes CO₂, makes ATP and NADPH from light, resupplies O₂, over half done by microbes. Light reactions → ATP + NADPH; dark reactions (Calvin cycle) → fix CO₂.'}
+},
+Q:[
+{s:'ea',t:['tf'],q:'If the final electron acceptor is an organic compound such as pyruvate, the process is called fermentation.',o:TF,a:0,w:'This is true. Inorganic O₂ = aerobic respiration; other inorganic acceptors = anaerobic respiration.',r:'slide 3',v:[['organic compound','مركب عضوي']]},
+{s:'ea',t:['tf'],q:'In fermentation, ATP is made mainly by oxidative phosphorylation in the ETC.',o:TF,a:1,w:'Fermentation partly oxidizes glucose and makes ATP by SUBSTRATE-LEVEL phosphorylation.',r:'slide 3',v:[['mainly','بشكل رئيسي'],['partially','جزئياً']]},
+{s:'ty',t:['tf'],q:'In homolactic fermentation, almost all of the pyruvate is converted to lactate by the enzyme lactate dehydrogenase.',o:TF,a:0,w:'This is true. Heterolactic fermentation makes lactate plus other compounds.',r:'slide 8',v:[['converted to','يتحوّل إلى']]},
+{s:'ar',t:['tf'],q:'All anaerobic microorganisms are killed by oxygen.',o:TF,a:1,w:'Some anaerobes can tolerate oxygen; others are sensitive and can be killed by it.',r:'slide 12',v:[['tolerate','يتحمّل'],['sensitive','حسّاس']]},
+{s:'ea',t:['mcq'],q:'If the final electron acceptor is nitrate, sulphate, sulphur or CO₂ (all inorganic), the process is called ..........',o:['aerobic respiration.','anaerobic respiration.','fermentation.','photosynthesis.'],a:1,w:'Inorganic acceptors other than O₂ = anaerobic respiration.',r:'slide 2',v:[['acceptor','مستقبِل']]},
+{s:'ea',t:['mcq'],q:'In fermentation, NADH must be oxidized back to NAD⁺, otherwise ..........',o:['G3P will not be oxidized, and glycolysis could stop.','more ATP will be made.','oxygen will be produced.','the ETC will speed up.'],a:0,w:'NAD⁺ is needed to oxidize G3P; without it glycolysis could stop.',r:'slide 3',v:[['otherwise','وإلا']]},
+{s:'ty',t:['mcq'],q:'Alcoholic fermentation by many fungi, protists and some bacteria produces ..........',o:['lactate only.','acetone and isopropanol.','ethanol and CO₂.','succinic acid.'],a:2,w:'Sugars → ethanol + CO₂. The CO₂ causes bread to rise.',r:'slide 6',v:[['ferment','يُخمّر']]},
+{s:'ty',t:['mcq'],q:'Lactate fermentation by lactic acid bacteria (LAB) is used to make ..........',o:['bread.','nail polish remover.','vinegar.','yogurt and pickles.'],a:3,w:'LAB are used to make yogurt and pickles.',r:'slide 6',v:[['pickles','المخللات']]},
+{s:'ty',t:['mcq'],q:'Heterolactic acid fermentation ..........',o:['produces only lactate.','produces lactate and other organic compounds, and may also produce CO₂ and ethanol.','needs oxygen.','happens in the ETC.'],a:1,w:'Heterolactic = lactate + significant other products (maybe CO₂ and ethanol).',r:'slide 8',v:[['significantly','بشكل كبير']]},
+{s:'ty',t:['mcq'],q:'Mixed acids fermentation and butanediol fermentation are examples of .......... fermentation, found especially in the family Enterobacteriaceae.',o:['homolactic','alcoholic','complex','aerobic'],a:2,w:'Complex fermentation: pyruvate is converted to many products at the same time.',r:'slides 8–9',v:[['numerous','عديدة']]},
+{s:'ar',t:['neg'],q:'The major electron acceptors in anaerobic respiration include all of the following <b class="neg">EXCEPT</b> ..........',o:['nitrate (NO₃⁻).','sulphate (SO₄²⁻).','carbon dioxide (CO₂).','oxygen (O₂).'],a:3,w:'Anaerobic respiration uses an inorganic acceptor OTHER THAN O₂.',r:'slide 11',v:[['major','رئيسي']]},
+{s:'ar',t:['mcq'],q:'Photosynthesis uses light energy to produce ATP and the reducing power ..........',o:['NADH.','NADPH.','FADH₂.','GTP.'],a:1,w:'Photosynthesis makes ATP and NADPH.',r:'slide 13',v:[['reducing power','القدرة الاختزالية']]},
+{s:'ar',t:['blank'],q:'In the .........., light energy is converted to ATP and NADPH; in the .........., ATP and NADPH are used to fix CO₂.',o:['dark reactions / light reactions','TCA cycle / ETC','light reactions / dark reactions (Calvin cycle)','glycolysis / fermentation'],a:2,w:'Light reactions capture light energy; dark reactions (Calvin cycle) fix CO₂.',r:'slide 14',v:[['captured','تُلتقط'],['fix','يُثبّت']]},
+{s:'ty',t:['fig'],f:'ferm',q:'In the figure, Saccharomyces ferments pyruvic acid to make wine and beer. What is product X?',o:['CO₂ and ethanol','Lactic acid','Acetic acid','Acetone and isopropanol'],a:0,w:'Saccharomyces makes CO₂ and ethanol (wine, beer).',r:'slide 10',v:[['product','ناتج']]},
+{s:'ea',t:['fig'],f:'fates',q:'The figure shows three fates of pyruvate. Which path happens only when oxygen is present?',o:['A','B','C','All of them'],a:1,w:'Path B (pyruvate → acetyl-CoA → citric acid cycle) is aerobic oxidation. A (lactate) and C (ethanol) are anaerobic fermentations.',r:'slide 7',v:[['fates','مصائر'],['present','موجود']]}
+]};
+
+LEC['21']={n:'The influence of environmental factors on microbial growth',
+T:{
+ so:{n:'Solutes, osmosis and water activity',r:'slides 2–8',k:'Hypotonic: lower solute outside → water enters → cell may burst. Hypertonic: higher solute outside → water leaves → membrane shrinks. Isotonic: same → no effect. In hypotonic places: cell wall, contractile vacuoles (protists), mechanosensitive channels. Water activity (aw): low = water bound; most grow at about 0.98. Osmotolerant, xerotolerant, osmophiles; halophiles (above 0.2 M NaCl), extreme halophiles (3–6.2 M).'},
+ ph:{n:'pH and temperature',r:'slides 9–13',k:'Acidophiles pH 0–5.5; alkaliphiles pH 8–11.5; most bacteria and protists are neutrophiles; most fungi pH 4–6. Microbes cannot regulate their temperature. Cardinal temperatures: minimum, optimum, maximum. Psychrophiles 0–20 °C, psychrotrophs 0–35 °C, mesophiles 20–45 °C, thermophiles 45–85 °C, hyperthermophiles 85–100 °C. Thermophiles: heat-stable enzymes, saturated and branched fatty acids.'},
+ ox:{n:'Oxygen, pressure and radiation',r:'slides 14–22',k:'Obligate aerobe (20% O₂), obligate anaerobe (killed by O₂), microaerophile (2–10% O₂), facultative anaerobe (grows better with O₂), aerotolerant anaerobe (with or without O₂). Piezotolerant vs piezophilic (needs high pressure; unsaturated, shorter fatty acids). Ionizing radiation (< 200 nm; X-rays, gamma) is most dangerous; UV 200–400 nm, most lethal 260 nm (absorbed by DNA).'}
+},
+Q:[
+{s:'so',t:['tf'],q:'In an isotonic solution, the solute concentration is the same outside and inside the cell, so the movement of water is not affected.',o:TF,a:0,w:'This is true.',r:'slide 5',v:[['isotonic','متساوي التوتر'],['movement','حركة']]},
+{s:'ph',t:['tf'],q:'Most fungi prefer more acidic surroundings, about pH 4 to 6.',o:TF,a:0,w:'This is true. Most bacteria and protists are neutrophiles.',r:'slide 9',v:[['surroundings','البيئة المحيطة'],['prefer','يُفضّل']]},
+{s:'ph',t:['tf'],q:'Microorganisms can regulate their internal temperature, just like humans.',o:TF,a:1,w:'Microorganisms CANNOT regulate their internal temperature, so temperature changes affect their enzymes.',r:'slide 10',v:[['regulate','يُنظّم'],['internal','داخلي']]},
+{s:'so',t:['mcq'],q:'In hypotonic environments, protists expel excess water using ..........',o:['cell walls.','contractile vacuoles.','lysosomes.','chloroplasts.'],a:1,w:'Protists use contractile vacuoles. The cell wall prevents over-expansion; MS channels let solutes leave.',r:'slide 6',v:[['expel','يطرد'],['excess','الزائد']]},
+{s:'so',t:['mcq'],q:'Low water activity (aw) means ..........',o:['there is a lot of free water.','the pH is low.','the temperature is high.','most water is bound and not available to microorganisms.'],a:3,w:'Low aw = water is bound, not available. Most microbes grow well at about 0.98.',r:'slide 7',v:[['available','متوفر / متاح'],['bound','مرتبط']]},
+{s:'so',t:['mcq'],q:'Microorganisms that prefer high solute concentrations (low water activity) are called .......... ; halophiles are one type of them.',o:['osmophiles','acidophiles','psychrophiles','piezophiles'],a:0,w:'Osmophiles prefer high solute; halophiles need NaCl above about 0.2 M.',r:'slide 7',v:[['high solute concentration','تركيز مُذاب عالٍ']]},
+{s:'ph',t:['mcq'],q:'Acidophiles grow best between pH ..........',o:['8 and 11.5.','6 and 8.','0 and 5.5.','4 and 6.'],a:2,w:'Acidophiles: pH 0–5.5. Alkaliphiles: pH 8–11.5.',r:'slide 9',v:[['grow best','ينمو بأفضل شكل']]},
+{s:'ph',t:['num'],q:'Mesophiles grow between ..........',o:['0 °C and 20 °C.','20 °C and 45 °C.','45 °C and 85 °C.','85 °C and 100 °C.'],a:1,w:'Psychrophiles 0–20, mesophiles 20–45, thermophiles 45–85, hyperthermophiles 85–100 °C.',r:'slide 12',v:[['between','بين']]},
+{s:'ph',t:['neg'],q:'Which of the following is <b class="neg">NOT</b> an adaptation of thermophiles?',o:['Heat-stable enzymes','Protein synthesis systems that work at high temperatures','Membranes with more saturated and more branched fatty acids','Contractile vacuoles that expel water'],a:3,w:'Contractile vacuoles are used by protists in hypotonic environments.',r:'slide 13',v:[['adaptation','تكيّف'],['heat-stable','ثابت حرارياً']]},
+{s:'ox',t:['mcq'],q:'Facultative anaerobes ..........',o:['require 20% O₂.','do not require O₂, but grow better in its presence.','are usually killed by O₂.','require 2 to 10% O₂.'],a:1,w:'Facultative anaerobes do not need O₂ but grow better with it.',r:'slide 14',v:[['require','يحتاج']]},
+{s:'ox',t:['mcq'],q:'Piezophilic (barophilic) microorganisms ..........',o:['are killed by high salt.','grow best at pH 0.','need light to grow.','require high pressure for growth.'],a:3,w:'Piezophiles need high pressure, as in the deep sea.',r:'slide 20',v:[['pressure','ضغط'],['deep sea','أعماق البحار']]},
+{s:'ox',t:['mcq'],q:'The most lethal UV wavelength is 260 nm because ..........',o:['it heats the cell.','it is absorbed by DNA.','it is the longest wavelength.','it breaks the cell wall.'],a:1,w:'260 nm is absorbed by DNA. DNA damage can be repaired by several repair mechanisms.',r:'slide 22',v:[['lethal','مميت'],['absorbed','يُمتص']]},
+{s:'so',t:['fig'],f:'tonic',q:'Look at the three cells in the figure. Which cell is in a hypertonic solution?',o:['A','B','C','None of them'],a:2,w:'Cell C: more solute outside, so water leaves and the membrane shrinks.',r:'slide 5',v:[['hypertonic','مفرط التوتر (عالي التركيز)']]},
+{s:'so',t:['fig'],f:'tonic',q:'Cell A in the figure is swelling because water is entering it. The solution around cell A is ..........',o:['hypotonic.','hypertonic.','isotonic.','neutral.'],a:0,w:'Lower solute outside → water enters → the cell swells and may burst = hypotonic.',r:'slides 5–6',v:[['swelling','ينتفخ'],['hypotonic','ناقص التوتر (منخفض التركيز)']]},
+{s:'ox',t:['fig'],f:'o2tubes',q:'Tube 5 in the figure shows growth only at the bottom, where there is no oxygen. This organism is ..........',o:['an obligate aerobe.','a facultative anaerobe.','an obligate anaerobe.','a microaerophile.'],a:2,w:'Growth only where there is no O₂ = obligate (strict) anaerobe. Tube 1 (top only) is an obligate aerobe.',r:'slides 14 and 19',v:[['bottom','الأسفل'],['tube','أنبوب']]}
+]};
+
+LEC['22']={n:'Important fields of microbiology',
+T:{
+ te:{n:'Infection, pathogens and virulence',r:'slides 3–6',k:'Infection: a pathogen grows on or in a host. Infectious disease: change from health caused by a pathogen or its products. Pathogen = causes disease; pathogenicity = ability to cause disease. Opportunistic pathogens: resident microbiota that infect a compromised host. Virulence = degree of pathogenicity (how bad). Factors: type and number of virulence factors, mode of transmission, survival outside the host, transfer between bacteria.'},
+ di:{n:'Types of disease and transmission',r:'slides 7–16',k:'Sporadic (occasional, bacterial meningitis), endemic (steady low level, common cold), hyperendemic (above endemic, cold in winter), epidemic (many at once, influenza), pandemic (at least two countries, COVID-19). Airborne (droplets < 1 m = direct), contact (direct, indirect), vehicles (fomites, air, food, water), vectors (arthropods, vertebrates), vertical (mother to unborn child, congenital).'},
+ im:{n:'Immunity and symbiosis',r:'slides 18–25',k:'Innate immunity: first line, general (skin, mucus, antimicrobial chemicals, complement: recruit WBCs, lyse microbes, promote phagocytosis). Adaptive: second line, specific, remembers; T and B lymphocytes (B → plasma cells → antibodies). Phagocytosis: Metchnikoff, 1884. Symbiosis: facultative (Rhizobium) or obligatory (viruses). Mutualism: obligatory benefit; cooperation: non-obligatory benefit; antagonism: one harms another.'},
+ bt:{n:'Ecology, biotechnology and environmental microbiology',r:'slides 27–34',k:'Biogeochemical cycling: movement, transformation, biotransformation. Biotechnology products: antibiotics (over 65% from Streptomyces and filamentous fungi), amino acids (lysine, glutamic acid, MSG), organic acids (citric acid from Aspergillus niger), enzymes (mostly hydrolases), biofuels (ethanol, hydrogen). Environmental: drinking water (filtration, chlorination), wastewater, microbial fuel cells, bioremediation.'}
+},
+Q:[
+{s:'te',t:['tf'],q:'Virulence is the degree of pathogenicity, that is, how much harm a pathogen can cause.',o:TF,a:0,w:'This is true. Virulence tells us how bad the pathogen can be.',r:'slide 5',v:[['degree','درجة'],['harm','ضرر']]},
+{s:'di',t:['tf'],q:'Fomites, such as surgical instruments, drinking vessels and bedding, are examples of vectors.',o:TF,a:1,w:'Fomites are VEHICLES (non-living materials). Vectors are living organisms such as insects.',r:'slides 13–14',v:[['fomites','الأدوات الناقلة للعدوى'],['vectors','نواقل حيّة']]},
+{s:'di',t:['tf'],q:'Droplets need close proximity (less than 1 meter) to pass between hosts, so they are considered to be transmitted directly.',o:TF,a:0,w:'This is true. Aerosols that travel more than 1 meter use the air as a vehicle.',r:'slides 11 and 13',v:[['proximity','قُرب'],['transmitted','ينتقل']]},
+{s:'bt',t:['tf'],q:'Citric acid is produced by Aspergillus niger growing under high sugar concentrations.',o:TF,a:0,w:'This is true. Organic acids like citric acid are used mainly as preservatives.',r:'slide 30',v:[['preservatives','مواد حافظة']]},
+{s:'te',t:['blank'],q:'Any organism that causes disease is known as a .........., and its ability to cause disease is called ..........',o:['host / immunity','pathogen / pathogenicity','vector / virulence','fomite / infection'],a:1,w:'Pathogen = disease producer; pathogenicity = its ability to cause disease.',r:'slide 4',v:[['ability','القدرة']]},
+{s:'te',t:['mcq'],q:'Resident microbiota (such as those of the gut or skin) that infect a host with a weakened immune system are called ..........',o:['vectors.','fomites.','opportunistic pathogens.','antigens.'],a:2,w:'They become opportunistic pathogens when they leave their niche or the host is compromised.',r:'slide 5',v:[['weakened','ضعيف'],['resident','مقيم']]},
+{s:'di',t:['mcq'],q:'The common cold keeps a steady, low-level frequency in a population. It is an example of an .......... disease.',o:['sporadic','endemic','epidemic','pandemic'],a:1,w:'Endemic = steady, low-level frequency at a moderately regular interval.',r:'slide 7',v:[['steady','ثابت'],['frequency','تكرار']]},
+{s:'di',t:['mcq'],q:'COVID-19 is an example of a .......... disease, because it increased within a large population in at least two countries.',o:['sporadic','endemic','hyperendemic','pandemic'],a:3,w:'Pandemic (Greek pan = all): over at least two countries.',r:'slide 8',v:[['increase','زيادة']]},
+{s:'di',t:['mcq'],q:'Living organisms that can transmit a pathogen, such as insects, ticks and fleas, are called ..........',o:['vehicles.','fomites.','vectors.','plasma cells.'],a:2,w:'Vectors are living transmitters: arthropods and vertebrates.',r:'slide 14',v:[['ticks','القراد'],['fleas','البراغيث']]},
+{s:'di',t:['mcq'],q:'A baby born with an infection that came from its infected mother has a .......... infection. This is vertical transmission.',o:['airborne','congenital','vector-borne','vehicle'],a:1,w:'Congenital (born together): e.g. syphilis, herpes, German measles, toxoplasmosis.',r:'slide 16',v:[['congenital','خِلقي'],['unborn child','الجنين']]},
+{s:'im',t:['neg'],q:'Innate immunity includes all of the following <b class="neg">EXCEPT</b> ..........',o:['skin.','mucus.','proteins of the complement system.','antibodies made by plasma cells.'],a:3,w:'Antibodies from plasma cells (from B lymphocytes) are part of ADAPTIVE immunity.',r:'slides 19–20',v:[['innate','فطري'],['antibodies','الأجسام المضادة']]},
+{s:'im',t:['mcq'],q:'Adaptive immunity ..........',o:['is the first line of defence.','includes specific mechanisms and can remember invaders.','includes only skin and mucus.','was discovered by Metchnikoff in 1884.'],a:1,w:'Adaptive = second line, specific, and it remembers. Metchnikoff discovered phagocytosis.',r:'slides 20–21',v:[['line of defence','خط الدفاع'],['remember','يتذكّر']]},
+{s:'im',t:['blank'],q:'Mutualism is .........., while cooperation is ..........',o:['non-obligatory / obligatory','harmful to one partner / neutral','found only in viruses / found only in fungi','obligatory (partners cannot survive when separated) / non-obligatory (both partners still benefit)'],a:3,w:'Mutualism: obligatory mutual benefit. Cooperation: non-obligatory mutual benefit.',r:'slide 25',v:[['obligatory','إجباري'],['partners','الشركاء']]},
+{s:'bt',t:['mcq'],q:'More than 65% of all antibiotics are produced by members of the genus .......... and by filamentous fungi.',o:['Streptomyces','Rhizobium','Aspergillus niger','Saccharomyces'],a:0,w:'Streptomyces and filamentous fungi produce most antibiotics.',r:'slide 30',v:[['genus','جنس']]},
+{s:'di',t:['fig'],f:'fomite',q:'The figure shows a pathogen spreading to several people through a shared drinking cup. This is .......... transmission, and the cup is a ..........',o:['vector-borne / vector','vehicle / fomite','vertical / vector','airborne / droplet'],a:1,w:'A non-living object that spreads a pathogen to many hosts is a fomite, a common vehicle.',r:'slide 13',v:[['shared','مشترك'],['spreading','ينتشر']]}
+]};
+
+/* replacements for questions that matched the real exam */
+const P={
+'10':[
+[3,{s:'en',t:['tf'],q:'Eukaryotic cells are morphologically diverse, which helps them adapt to different environments.',o:TF,a:0,w:'This is true. Their shapes vary widely, and their size is typically larger than bacteria and archaea.',r:'slide 6',v:[['morphologically diverse','متنوّع في الشكل'],['adapt','يتكيّف']]}],
+[4,{s:'cy',t:['tf'],q:'The cytosol is the solid part of the cytoplasm, and it contains no organelles.',o:TF,a:1,w:'The cytosol is the LIQUID component of the cytoplasm, and the organelles are located in it.',r:'slide 11',v:[['solid','صلب'],['liquid','سائل']]}],
+[5,{s:'en',t:['mcq'],q:'In eukaryotes, the cell envelope consists of ..........',o:['the nucleus and the ribosomes.','the plasma membrane plus external coverings.','the cytosol only.','the Golgi apparatus and the ER.'],a:1,w:'Cell envelope = plasma membrane + external coverings (such as a cell wall). It gives barrier, protection and transport functions.',r:'slides 9 and 22',v:[['consists of','يتكوّن من'],['external coverings','الأغطية الخارجية']]}],
+[6,{s:'cy',t:['neg'],q:'Major functions of intermediate filaments include all of the following <b class="neg">EXCEPT</b> ..........',o:['playing a structural role.','supporting the nuclear envelope.','linking cells together to form tissues.','separating chromosomes during mitosis.'],a:3,w:'Separating chromosomes is a function of microtubules, not intermediate filaments.',r:'slides 14–15',v:[['structural role','دور بنائي'],['link together','يربط معاً']]}],
+[14,{s:'en',t:['fig'],f:'cell',q:'In the figure, which number points to the structure used for DNA storage, the most profound difference between eukaryotes and bacterial and archaeal cells?',o:['1','2','3','5'],a:0,w:'Number 1 is the nucleus. It stores the DNA.',r:'slide 3',v:[['storage','تخزين']]}]
+],
+'11':[
+[1,{s:'nu',t:['tf'],q:'The nucleus is a spherical, membrane-bound structure that houses the chromosomes.',o:TF,a:0,w:'This is true. The chromosomes contain the genetic information.',r:'slide 7',v:[['spherical','كروي'],['houses','يحتوي / يأوي']]}],
+[4,{s:'mo',t:['mcq'],q:'Chloroplasts are pigment-containing organelles that are observed in ..........',o:['plants and algae.','animals only.','bacteria and archaea.','viruses.'],a:0,w:'Chloroplasts are found in plants and algae, and they are the site of photosynthetic reactions.',r:'slide 13',v:[['pigment','صبغة'],['observed','يُلاحظ / يوجد']]}],
+[9,{s:'mo',t:['mcq'],q:'A chloroplast is a type of ..........',o:['lysosome.','nucleolus.','plastid.','ribosome.'],a:2,w:'Chloroplasts are a type of plastid.',r:'slide 13',v:[['type of','نوع من']]}],
+[12,{s:'mo',t:['tf'],q:'Flagella are long, whip-like filaments that move in an undulating fashion.',o:TF,a:0,w:'This is true. “Undulating” means rising and falling smoothly, like a wave.',r:'slide 12',v:[['whip-like','يشبه السوط'],['undulating','متموّج']]}]
+],
+'12':[
+[2,{s:'ph',t:['tf'],q:'Microsporidia can be used as biocontrol agents against agricultural pests and mosquitoes.',o:TF,a:0,w:'This is true. This is listed as a benefit of Microsporidia (representative member: Enterocytozoon).',r:'slide 12',v:[['biocontrol agents','عوامل مكافحة حيوية'],['pests','الآفات']]}],
+[4,{s:'im',t:['mcq'],q:'Lichens are a symbiosis between fungi and ..........',o:['plant roots.','viruses.','algae or cyanobacteria.','protozoa.'],a:2,w:'Lichens = fungi + algae or cyanobacteria. Fungi with plant roots form mycorrhizae.',r:'slide 25',v:[['symbiosis','تعايش']]}],
+[5,{s:'cl',t:['blank'],q:'The three-domain classification was made by .......... and colleagues in the late 1970s, while the five-kingdom classification was made by .......... in 1969.',o:['Whittaker / Woese','Woese / Whittaker','Burki / Woese','Whittaker / Burki'],a:1,w:'Three domains: Carl Woese (late 1970s, new). Five kingdoms: Robert H. Whittaker (1969, old).',r:'slide 8',v:[['classification','تصنيف'],['colleagues','زملاء']]}],
+[6,{s:'ph',t:['mcq'],q:'Batrachochytrium dendrobatidis is a chytrid. According to the slides, chytrids infect ..........',o:['humans, fish and insects.','amphibians and plants.','only bacteria.','only fungi.'],a:1,w:'Chytrids infect amphibians and plants, and they help in the cycling of nutrients. Microsporidia are the parasites of humans, fish and insects.',r:'slide 14',v:[['amphibians','البرمائيات']]}],
+[8,{s:'ph',t:['mcq'],q:'Glomerospores are the asexual spores of ..........',o:['Zygomycetes.','Ascomycota.','Microsporidia.','Glomeromycetes.'],a:3,w:'Glomeromycetes (Glomus): coenocytic hyphae, no known sexual spores, asexual glomerospores.',r:'slide 19',v:[['asexual spores','أبواغ لاجنسية']]}],
+[9,{s:'ph',t:['mcq'],q:'Rhizopus stolonifer (Zygomycetes) has .......... hyphae.',o:['septate','coenocytic (aseptate)','no','basidia-forming'],a:1,w:'Zygomycetes have coenocytic hyphae (no cross-walls).',r:'slide 17',v:[['hyphae','الخيوط الفطرية']]}],
+[10,{s:'ph',t:['mcq'],q:'In Basidiomycota (club fungi), asexual reproduction happens by ..........',o:['fragmentation and budding.','motile spores.','ascospores in an ascus.','glomerospores.'],a:0,w:'Basidiomycetes: septate hyphae, sexual basidiospores, asexual fragmentation and budding.',r:'slide 23',v:[['fragmentation','التجزؤ']]}],
+[14,{s:'gc',t:['fig'],f:'extdig',q:'The figure shows a fungal hypha releasing enzymes (red arrows) and taking in small nutrient molecules (green arrows). What does this show?',o:['Fungi digest food outside the cell and then absorb the nutrients.','Fungi make their food by photosynthesis.','Fungi engulf food by phagocytosis.','Fungi make their food from CO₂.'],a:0,w:'Fungi secrete extracellular enzymes to digest food externally, then absorb the nutrients.',r:'slide 3',v:[['extracellular','خارج الخلية'],['absorb','يمتص']]}]
+],
+'13':[
+[2,{s:'gc',t:['tf'],q:'Protists are always free-living; none of them attach to solid surfaces or hosts.',o:TF,a:1,w:'Protists may be free-living OR attached to solid surfaces or hosts.',r:'slide 5',v:[['free-living','حرّ المعيشة'],['attach','يلتصق']]}],
+[5,{s:'gr',t:['mcq'],q:'Protozoa are heterotrophic, and they are usually ..........',o:['primary producers.','photosynthetic.','ingestive feeders that ingest food particles.','decomposers that reproduce by spores.'],a:2,w:'Protozoa (animal-like protists) are heterotrophic ingestive feeders.',r:'slide 13',v:[['ingestive feeders','تتغذى بالابتلاع'],['particles','جزيئات']]}],
+[6,{s:'gc',t:['mcq'],q:'Heterotrophic protists (mainly protozoa) could be ..........',o:['parasitic or saprophytic.','only photosynthetic.','only autotrophic.','only viruses.'],a:0,w:'Heterotrophs could be parasitic or saprophytic. Algae are the autotrophs.',r:'slide 5',v:[['parasitic','طفيلي'],['saprophytic','رمّي']]}],
+[7,{s:'gr',t:['mcq'],q:'Fungus-like protists include acellular slime molds and cellular water molds, which are called ..........',o:['Chlorophyta.','Oomycota.','diatoms.','dinoflagellates.'],a:1,w:'Water molds = Oomycota. Chlorophyta, diatoms and dinoflagellates are algae-like.',r:'slide 15',v:[['slime molds','الفطريات الغروية'],['water molds','الفطريات المائية']]}],
+[10,{s:'gr',t:['mcq'],q:'Edible seaweed is an example of the importance of ..........',o:['protozoa.','slime molds.','water molds.','algae-like protists.'],a:3,w:'Seaweed is algae, so it belongs to the algae-like protists.',r:'slide 16',v:[['edible','صالح للأكل'],['seaweed','الأعشاب البحرية']]}]
+],
+'14':[
+[2,{s:'de',t:['tf'],q:'Most of the viruses that exist today are eukaryotic viruses.',o:TF,a:0,w:'This is true. Viruses infect eukaryotes and prokaryotes, but most present viruses are eukaryotic viruses.',r:'slide 4',v:[['exist','موجود']]}],
+[10,{s:'cc',t:['neg'],q:'The ICTV classifies viruses using all of the following <b class="neg">EXCEPT</b> ..........',o:['the type of nucleic acid.','capsid symmetry.','the presence or absence of an envelope.','their ability to grow on artificial media.'],a:3,w:'ICTV uses nucleic acid type, shape, host, capsid symmetry, envelope and dimensions. Viruses cannot grow on artificial media at all.',r:'slides 12–13',v:[['symmetry','تماثل']]}]
+],
+'15':[
+[7,{s:'el',t:['mcq'],q:'The main reservoir of nitrogen on the planet is ..........',o:['nitrate in rocks.','N₂ gas.','ammonia in water.','proteins.'],a:1,w:'N₂ gas, about 79% of Earth’s atmosphere, is the main nitrogen reservoir.',r:'slide 9',v:[['reservoir','مخزون']]}],
+[10,{s:'el',t:['mcq'],q:'Nitrogen is an important component of ..........',o:['cellulose only.','lipids only.','nucleic acids (DNA, RNA), proteins and ATP.','water.'],a:2,w:'Nitrogen is in nucleic acids, proteins and ATP.',r:'slide 9',v:[['component','مكوّن']]}],
+[12,{s:'nu',t:['mcq'],q:'Micronutrients are often supplied in ..........',o:['water or media components.','light.','the atmosphere only.','growth factors.'],a:0,w:'Micronutrients are needed in small amounts and are often supplied in water or media components.',r:'slide 5',v:[['supplied','يُزوَّد']]}],
+[13,{s:'nt',t:['fig'],f:'ntype3',q:'The card describes a microorganism. What is its nutritional type?',o:['Photolithoautotroph','Chemoorganoheterotroph','Chemolithoautotroph','Photoorganoheterotroph'],a:3,w:'Light → photo; organic electrons → organo; organic carbon → heterotroph = photoorganoheterotroph.',r:'slides 14–15',v:[['card','بطاقة']]}]
+],
+'16':[
+[10,{s:'pa',t:['mcq'],q:'Facilitated diffusion is commonly used to transport ..........',o:['sugars and amino acids.','whole cells.','viruses.','DNA molecules.'],a:0,w:'Facilitated diffusion commonly transports sugars and amino acids.',r:'slide 7',v:[['commonly','عادةً / غالباً']]}],
+[11,{s:'pa',t:['mcq'],q:'Compared with simple diffusion, facilitated diffusion needs a .......... concentration gradient for significant uptake of molecules.',o:['larger','smaller','reversed','zero'],a:1,w:'A smaller concentration gradient is enough for significant uptake, because the proteins help.',r:'slide 7',v:[['gradient','تدرّج'],['significant','كبير / ملحوظ']]}]
+],
+'17':[
+[2,{s:'me',t:['tf'],q:'Electronic counters, such as the Coulter counter, are often used for large organisms and blood cells, but not for prokaryotes.',o:TF,a:0,w:'This is true. Each time a cell passes through the small opening, the electrical resistance increases, and this is counted.',r:'slide 18',v:[['electrical resistance','المقاومة الكهربائية'],['opening','فتحة']]}],
+[4,{s:'ph',t:['mcq'],q:'On the bacterial growth curve, the y-axis shows ..........',o:['the dry weight of the cells.','the log number of viable cells.','the temperature.','the pH.'],a:1,w:'Note from the slides: the y-axis is the LOG number of viable cells.',r:'slide 5',v:[['axis','محور']]}],
+[8,{s:'me',t:['mcq'],q:'Viable cell counts (pour plate and spread plate) are inaccurate if ..........',o:['the cells form clumps (aggregates).','the sample is from water.','there are 25 to 250 colonies.','the medium is solid.'],a:0,w:'Clumps grow into one colony, so the count becomes too low.',r:'slide 20',v:[['clumps','تكتّلات'],['inaccurate','غير دقيق']]}],
+[12,{s:'me',t:['mcq'],q:'Viable cell counts are commonly used for counting viable bacteria in ..........',o:['blood cells only.','viruses.','water, food and soil.','prions.'],a:2,w:'They are simple and sensitive, and commonly used for water, food and soil.',r:'slide 20',v:[['sensitive','حسّاس']]}],
+[13,{s:'me',t:['fig','num'],f:'serial',q:'The figure shows a serial dilution: each time, 1 mL is moved into 9 mL of broth. What is the dilution in tube 3?',o:['1:10','1:100','1:1,000','1:10,000'],a:2,w:'Each step dilutes 10 times: 1:10 → 1:100 → 1:1,000.',r:'slides 21–23',v:[['serial dilution','التخفيف المتسلسل'],['broth','مرق (وسط سائل)']]}],
+[14,{s:'me',t:['fig','num'],f:'serial',q:'In the figure, 0.1 mL from tube 3 was plated and 45 colonies grew. What is the number of CFUs/mL in the original sample?',o:['4.5 × 10⁵','4.5 × 10³','4.5 × 10⁴','4.5 × 10⁶'],a:0,w:'CFU/mL = 45 ÷ 0.1 × 1,000 = 450,000 = 4.5 × 10⁵.',r:'slide 23',v:[['plated','زُرع على طبق']]}]
+],
+'18':[
+[3,{s:'ac',t:['tf'],q:'A higher or lower pH than the optimal pH increases the rate of enzyme activity.',o:TF,a:1,w:'Higher or lower pH than the optimum results in a LOWER rate of enzyme activity.',r:'slide 14',v:[['optimal','الأمثل'],['increases','يزيد']]}],
+[9,{s:'ac',t:['mcq'],q:'The optimal pH and temperature of a microorganism ..........',o:['are always pH 7 and 37 °C.','are not related to its enzymes.','correlate with the optimal pH and temperature of its enzymes.','depend only on light.'],a:2,w:'pH and temperature optima of a microorganism correlate with its enzyme optima.',r:'slide 15',v:[['correlate','يرتبط / يتوافق']]}],
+[11,{s:'en',t:['mcq'],q:'In an enzyme, the protein part is the apoenzyme, and the non-protein part is the ..........',o:['substrate.','co-factor.','active site.','product.'],a:1,w:'Apoenzyme = protein part; co-factor = non-protein part.',r:'slides 8–9',v:[['non-protein','غير بروتيني']]}],
+[14,{s:'ac',t:['fig'],f:'phcurve',q:'In the graph, point P is the pH at which the enzyme works at its highest rate. What is it called?',o:['The optimal pH','The activation pH','The denaturation point','The saturation point'],a:0,w:'The pH at which enzymes function at the highest rate is the optimal pH; it can be a point or a range.',r:'slide 14',v:[['highest rate','أعلى معدّل']]}]
+],
+'19':[
+[3,{s:'gl',t:['tf'],q:'Glycolysis occurs in almost all organotrophic microorganisms and is the main pathway to break down glucose.',o:TF,a:0,w:'This is true.',r:'slide 7',v:[['break down','يُحلّل / يكسّر']]}],
+[5,{s:'gl',t:['mcq'],q:'Glycolysis is also called the .......... pathway.',o:['Krebs','Embden-Meyerhof','Calvin','PTS'],a:1,w:'Glycolysis = Embden-Meyerhof pathway. The Krebs cycle is the TCA cycle.',r:'slides 4 and 7',v:[['also called','يُسمّى أيضاً']]}],
+[9,{s:'et',t:['num'],q:'Glycolysis and the TCA cycle together yield about .......... ATP per glucose directly, by substrate-level phosphorylation.',o:['2','4','32','38'],a:1,w:'About 4 ATP directly (2 + 2). More ATP comes later from NADH and FADH₂ in the ETC.',r:'slide 10',v:[['yield','يُنتج'],['directly','مباشرةً']]}],
+[14,{s:'et',t:['fig'],f:'chain',q:'In the figure, electrons pass from FeS to carrier X and then to the cytochromes. What is carrier X?',o:['Ubiquinone (CoQ)','Pyruvate','ATP','Acetyl-CoA'],a:0,w:'FeS → ubiquinone (CoQ) → cytochromes → final acceptor.',r:'slide 12',v:[['carrier','ناقل']]}]
+],
+'20':[
+[0,{s:'ea',t:['tf'],q:'In fermentation, glucose is only partially oxidized, instead of being completely oxidized as in the ETC.',o:TF,a:0,w:'This is true.',r:'slide 3',v:[['partially','جزئياً'],['completely','كلياً']]}],
+[1,{s:'ty',t:['tf'],q:'In complex fermentation, pyruvate is converted to only one end-product.',o:TF,a:1,w:'In complex fermentation, pyruvate is converted to NUMEROUS products at the same time.',r:'slide 8',v:[['end-product','الناتج النهائي']]}],
+[2,{s:'ty',t:['tf'],q:'Fermentation allows microorganisms to adapt to anaerobic habitats that contain organic compounds.',o:TF,a:0,w:'This is true.',r:'slide 6',v:[['habitats','موائل / بيئات']]}],
+[4,{s:'ea',t:['mcq'],q:'Many chemoorganotrophic microorganisms ferment instead of respiring oxygen because they ..........',o:['cannot live in the presence of O₂, or cannot tolerate it.','prefer light energy.','have no glycolysis.','have no ribosomes.'],a:0,w:'They cannot live with O₂ or cannot tolerate it, so they use fermentation.',r:'slide 3',v:[['tolerate','يتحمّل']]}],
+[6,{s:'ty',t:['mcq'],q:'Fermentations are divided into different types based on the ..........',o:['amount of oxygen.','size of the cell.','type of end-product.','temperature.'],a:2,w:'Types of fermentation are named by their end-product (alcoholic, lactic acid, and so on).',r:'slide 6',v:[['based on','بناءً على']]}],
+[7,{s:'ty',t:['neg'],q:'Lactic acid fermentation is found in all of the following <b class="neg">EXCEPT</b> ..........',o:['bacteria such as Bacillus.','protists such as Chlorella.','animal skeletal muscle.','viruses.'],a:3,w:'Viruses have no metabolism of their own. Lactic acid fermentation is found in Bacillus, Chlorella, water molds and skeletal muscle.',r:'slide 6',v:[['skeletal muscle','العضلات الهيكلية']]}],
+[8,{s:'ty',t:['mcq'],q:'Complex fermentation is found in many bacteria, especially in the family ..........',o:['Streptomyces.','Enterobacteriaceae.','Chlorella.','Rhizobium.'],a:1,w:'Complex fermentation is found especially in Enterobacteriaceae.',r:'slide 8',v:[['family','عائلة (فصيلة)']]}],
+[9,{s:'ar',t:['tf'],q:'More than half of all photosynthesis on the planet is performed by microorganisms.',o:TF,a:0,w:'This is true.',r:'slide 13',v:[['more than half','أكثر من النصف'],['planet','الكوكب']]}],
+[10,{s:'ea',t:['fig'],f:'routes',q:'The figure shows two routes for glucose. Which route makes ATP only by substrate-level phosphorylation and partially oxidizes glucose?',o:['Route 1','Route 2','Both routes','Neither route'],a:1,w:'Route 2 is fermentation: partial oxidation and ATP by substrate-level phosphorylation. Route 1 completely oxidizes glucose through the ETC.',r:'slide 3',v:[['route','مسار']]}],
+[13,{s:'ty',t:['fig'],f:'butan',q:'The chart shows the products of one type of complex fermentation. Which type is it?',o:['Mixed acids fermentation','Butanediol fermentation','Homolactic fermentation','Alcoholic fermentation'],a:1,w:'Large amounts of butanediol and ethanol, with smaller amounts of lactic and formic acid = butanediol fermentation.',r:'slide 9',v:[['chart','رسم بياني'],['amounts','كميات']]}]
+],
+'21':[
+[6,{s:'so',t:['mcq'],q:'Microorganisms that grow under harsh conditions that would kill most other microorganisms are called ..........',o:['neutrophiles.','mesophiles.','extremophiles.','osmotolerant.'],a:2,w:'Extremophiles grow under harsh conditions.',r:'slide 2',v:[['harsh','قاسية']]}],
+[7,{s:'so',t:['num'],q:'Most microorganisms grow well at water activities (aw) of around ..........',o:['0.10','0.50','0.20','0.98'],a:3,w:'Most microorganisms grow well at an aw of about 0.98.',r:'slide 7',v:[['around','حوالي']]}],
+[8,{s:'ox',t:['mcq'],q:'Which of the following are extremely resistant to ionizing radiation?',o:['Most protists','Bacterial endospores and Deinococcus radiodurans','Mesophiles','All yeasts'],a:1,w:'Bacterial endospores and Deinococcus radiodurans are extremely resistant to ionizing radiation.',r:'slide 22',v:[['resistant','مقاوم'],['ionizing radiation','الإشعاع المؤيّن']]}],
+[9,{s:'ph',t:['tf'],q:'Below the optimum temperature, enzymes work faster than at the optimum.',o:TF,a:1,w:'Below the optimum temperature, enzymes are NOT functional.',r:'slide 10',v:[['below','تحت / أقل من']]}],
+[10,{s:'ox',t:['tf'],q:'X-rays and gamma rays have the shortest wavelengths, so they are the most dangerous types of radiation.',o:TF,a:0,w:'This is true. They cause mutations, disrupt molecules, break H-bonds and destroy ring structures.',r:'slide 22',v:[['wavelength','الطول الموجي'],['dangerous','خطير']]}],
+[12,{s:'so',t:['fig'],f:'tonic',q:'Cell A in the figure is in a hypotonic solution. Which structure, drawn as a dashed line around cell C, protects cells by preventing the plasma membrane from over-expanding?',o:['The cell wall','The nucleolus','The capsid','A ribosome'],a:0,w:'In hypotonic environments, the cell wall protects the cell by preventing the membrane from over-expansion.',r:'slide 6',v:[['over-expanding','التمدد الزائد'],['dashed line','خط متقطّع']]}],
+[13,{s:'so',t:['fig'],f:'tonic',q:'The plasma membrane of cell A also has mechanosensitive (MS) channels. How do they help the cell in a hypotonic solution?',o:['They pump more water into the cell.','They allow solutes to leave the cell.','They make the cell wall thicker.','They add more solutes to the cell.'],a:1,w:'MS channels let solutes leave, which reduces the amount of water entering the cell.',r:'slide 6',v:[['channels','قنوات'],['solutes','المواد المذابة']]}],
+[14,{s:'ph',t:['fig'],f:'cardinal',q:'In the graph, point Y is where the growth rate is highest. It is called the ..........',o:['minimum temperature.','optimum temperature.','maximum temperature.','cardinal pH.'],a:1,w:'The three cardinal temperatures are minimum (X), optimum (Y) and maximum (Z).',r:'slide 11',v:[['cardinal','أساسي (رئيسي)']]}]
+],
+'22':[
+[0,{s:'im',t:['tf'],q:'Immunology is the study of how microorganisms make antibiotics.',o:TF,a:1,w:'Immunology is the study of the immune response to infection or disease.',r:'slide 18',v:[['immune response','الاستجابة المناعية']]}],
+[1,{s:'im',t:['tf'],q:'Phagocytosis was discovered by Metchnikoff in 1950.',o:TF,a:1,w:'Metchnikoff discovered phagocytosis in 1884. (1950 is when the adaptive immunity cells were discovered.)',r:'slides 20–21',v:[['discovered','اكتُشف']]}],
+[4,{s:'im',t:['mcq'],q:'Foreign molecules that enter the body, such as pathogenic microorganisms, viruses and toxins, are called ..........',o:['antibodies.','antigens.','vectors.','plasma cells.'],a:1,w:'Antigens are foreign molecules. The body’s mechanisms to remove them are the immune responses.',r:'slide 18',v:[['foreign','غريب'],['toxins','السموم']]}],
+[5,{s:'im',t:['mcq'],q:'B lymphocytes differentiate into .........., which produce antibodies.',o:['T lymphocytes','phagocytes','plasma cells','vectors'],a:2,w:'B lymphocytes → plasma cells → antibodies.',r:'slide 20',v:[['differentiate','تتمايز']]}],
+[6,{s:'di',t:['mcq'],q:'Air is not a suitable medium for the growth of pathogens. So, any airborne pathogen must have ..........',o:['originated from a source such as humans, animals, plants, soil, food or water.','multiplied in the air first.','come only from insects.','been a virus.'],a:0,w:'Airborne pathogens come from a source such as humans, other animals, plants, soil, food or water.',r:'slide 11',v:[['suitable','مناسب'],['originated','نشأ']]}],
+[7,{s:'di',t:['mcq'],q:'Most vectors are arthropods or vertebrates. Which of the following is a vertebrate vector?',o:['Ticks','Mites','Bats','Fleas'],a:2,w:'Vertebrate vectors: dogs, cats, skunks, bats. Ticks, mites and fleas are arthropods.',r:'slide 14',v:[['vertebrate','فقاري']]}],
+[9,{s:'di',t:['tf'],q:'Malaria, typhus and sleeping sickness are spread by vectors, and their pathogens are highly virulent.',o:TF,a:0,w:'This is true. When pathogen levels are very high in the host, a biting insect has a better chance of picking them up.',r:'slide 15',v:[['biting','لادغ']]}],
+[10,{s:'bt',t:['mcq'],q:'Amino acids such as lysine and glutamic acid are made by microorganisms and used in the food industry, for example as ..........',o:['antibiotics.','the flavour enhancer monosodium glutamate (MSG).','biofuels.','vectors.'],a:1,w:'They are used as nutritional supplements in bread and as flavour enhancers such as MSG.',r:'slide 30',v:[['flavour enhancer','مُحسّن نكهة']]}],
+[11,{s:'bt',t:['mcq'],q:'Most industrial microbial enzymes are bacterial or fungal in origin and are classified as .........., which break down natural polymers such as starches and proteins.',o:['hydrolases','antibiotics','organic acids','vectors'],a:0,w:'Most industrial microbial enzymes are hydrolases.',r:'slide 31',v:[['origin','أصل'],['polymers','بوليمرات']]}],
+[12,{s:'bt',t:['mcq'],q:'In the purification of drinking water, microorganisms and viruses are removed by ..........',o:['fermentation.','vaccination.','filtration and chlorination.','biofuels.'],a:2,w:'Filtration and chlorination remove microorganisms and viruses from drinking water.',r:'slide 34',v:[['purification','تنقية']]}],
+[14,{s:'bt',t:['fig'],f:'mfc',q:'In the figure, bacteria oxidize organic material and pass the electrons to an electrode, which lights a bulb. What is this device?',o:['A microbial fuel cell (MFC)','A fomite','A chemostat','A chlorination tank'],a:0,w:'A microbial fuel cell captures electrons from microorganisms to generate electricity.',r:'slide 34',v:[['electrode','قطب كهربائي'],['generate','يولّد']]}]
+]
+};
+P['12'].push([11,{s:'ph',t:['mcq'],q:'Truffles (<span class="ar">الفقع / الكمأة</span>) are shown on the slides as members of ..........',o:['Basidiomycota (club fungi).','Zygomycetes.','Ascomycota (sac fungi).','Chytrids.'],a:2,w:'Truffles appear on the Ascomycota (sac fungi) slide, with Saccharomyces cerevisiae.',r:'slide 21',v:[['truffles','الفقع / الكمأة'],['members','أعضاء']]}]);
+for(const l in P)P[l].forEach(([i,q])=>{LEC[l].Q[i]=q});
+
+const K={
+ tf:{n:'True / False',tip:'One wrong word makes the whole sentence False. Check every part: the name, the number, the place and the direction (in or out, high or low). Look for swapped facts, for example lysis vs budding, or carriers vs channels.'},
+ mcq:{n:'Multiple choice',tip:'Cover the choices and answer in your head first, then find the matching choice. Cross out choices that belong to another topic or another lecture.'},
+ neg:{n:'NOT / EXCEPT questions',tip:'You are looking for the wrong one or the odd one out. Circle NOT or EXCEPT, then write T or F next to each choice. The single F is your answer.'},
+ blank:{n:'Two-blank questions',tip:'Order matters. The first word of the pair goes in the first blank, the second word in the second blank. Read the whole sentence with your pair before you decide.'},
+ num:{n:'Numbers and calculations',tip:'Write the rule first, then put in the numbers: 2ⁿ cells after n generations; CFU/mL = colonies ÷ volume plated × dilution factor. Check the units (°C, %, pH, S, μm).'},
+ fig:{n:'Figure questions',tip:'Read the question first, then find the labels (numbers or letters) in the figure. Match each label to what you studied on the slides before you look at the choices.'}
+};
+const ENG={
+ tf:'Long True/False sentences often have two parts joined by “and”, “while” or “because”. Split the sentence there. Both parts must be correct for True.',
+ neg:'Words in capitals like NOT, EXCEPT and NOT TRUE turn the question upside down. Circle them first. (NOT = <span class="ar">ليس</span>, EXCEPT = <span class="ar">باستثناء</span>)',
+ blank:'When a sentence has two blanks (.......... / ..........), the answer pair follows the same order: first word → first blank.',
+ num:'Number words matter: “per” and “each” = for one (<span class="ar">لكل</span>), “dilution” = making it weaker with water or broth (<span class="ar">تخفيف</span>), “between” = from one number to another.',
+ fig:'Words like “labeled”, “panel”, “path” and “structure” send you to one part of the figure (labeled = <span class="ar">مُعلَّم</span>, panel = <span class="ar">جزء من الشكل</span>).',
+ mcq:'Before you read the choices, underline the main question words (which, what, why, where, called).'
+};
+const ORDER=['10','11','12','13','14','15','16','17','18','19','20','21','22'];
+const L='ABCDE';
+const $=s=>document.querySelector(s);
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const lab=(q,j)=>q.o.length===2||q.o[j].length<3?q.o[j]:L[j]+'. '+q.o[j];
+const kind=q=>q.f?2:q.o.length===2?0:1;
+const slAr=r=>{let m;
+ if(m=r.match(/^slides (\d+)–(\d+)$/))return `للسلايدات من ${m[1]} إلى ${m[2]}`;
+ if(m=r.match(/^slides (\d+) and (\d+)$/))return `لسلايد ${m[1]} وسلايد ${m[2]}`;
+ if(m=r.match(/^slide (\d+)$/))return `لسلايد ${m[1]}`;
+ return 'لـ'+r.replace(/slides?/g,'سلايد').replace(/–/g,' إلى ').replace(/ and /g,' و');
+};
+const rvK=(q)=>{const t=LEC[q.lec].T[q.s];return `<span class="ar rv">ارجع ${slAr(q.r)} بمحاضرة ${q.lec} وراجع:<span class="tp" dir="ltr">${t.n}</span></span>`};
+let cur='10',Q=[],SEC={};
+const ans={};let done=false,armed=false,armedTab=null;
+
+let tLeft=0,tTot=0,tId=null,tStart=0;
+const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+const stopT=()=>{clearInterval(tId);tId=null};
+const startT=()=>{stopT();const m=+$('#tm').value;const c=$('#clock');tTot=m*60;tLeft=tTot;tStart=Date.now();
+ if(!m){c.classList.remove('on','low');return}
+ c.classList.add('on');c.classList.remove('low');c.textContent='Time left '+fmt(tLeft);
+ tId=setInterval(()=>{tLeft=Math.max(0,tTot-Math.round((Date.now()-tStart)/1000));c.textContent='Time left '+fmt(tLeft);c.classList.toggle('low',tLeft<=120);
+  if(!tLeft){stopT();if(!done)grade(true)}},1000)};
+
+const gl=q=>'<div class="gl">'+q.v.map(([e,a])=>`<div><span>${e}</span><span class="ar">${a}</span></div>`).join('')+'</div>';
+const card=(q,i)=>{const cls=q.o.length===2?'tf':(q.o.every(x=>x.length<3)?'mt':'');
+ const opts=q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"><span>${lab(q,j)}</span></label>`).join('');
+ const chip=cur==='mixed'?`<span class="chip">L${q.lec}</span>`:'';
+ return `<div class="q" id="q${i}"><p class="stem"><span class="no">${i+1}.</span>${chip}${q.q}</p>${q.f?`<div class="fig">${FIG[q.f]}</div>`:''}<div class="opts ${cls}">${opts}</div><button class="help">Word help</button>${gl(q)}<div class="fb"></div></div>`};
+
+function build(id){
+ cur=id;done=false;armed=false;armedTab=null;for(const k in ans)delete ans[k];
+ let list;
+ if(id==='mixed'){list=[];ORDER.forEach(l=>list.push(...sh(LEC[l].Q.map(q=>({...q,lec:l}))).slice(0,2)));list=sh(list);
+  SEC={};ORDER.forEach(l=>SEC[l]={n:`L${l} · ${LEC[l].n}`})}
+ else{list=LEC[id].Q.map(q=>({...q,lec:id}));SEC=LEC[id].T}
+ Q=[0,1,2].flatMap(k=>list.filter(q=>kind(q)===k));
+ $('#ttl').textContent=id==='mixed'?'Mixed practice: all lectures (L10–L22)':`Lecture ${id}: ${LEC[id].n}`;
+ $('#qn').textContent=`${Q.length} questions`;$('#mins').textContent=`About ${Math.round(Q.length*1.2)} minutes`;
+ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.c===id));
+ const cnt=[0,1,2].map(k=>Q.filter(q=>kind(q)===k).length);let h='',n=0;
+ const heads=[['Part A: True or False','Choose True only if the whole sentence is correct.'],['Part B: Multiple choice','Choose the best answer.'],['Part C: Figure questions','Look at the figure, then choose the best answer.']];
+ [0,1,2].forEach(k=>{if(!cnt[k])return;h+=`<h2 class="part">${heads[k][0]}<small>Questions ${n+1}–${n+cnt[k]}. ${heads[k][1]}</small></h2>`;
+  for(let j=0;j<cnt[k];j++){h+=card(Q[n],n);n++}});
+ $('#qs').innerHTML=h;
+ $('#report').classList.remove('on');$('#report').innerHTML='';$('.foot').style.display='';
+ $('#go').textContent='Check my answers';$('#warn').classList.remove('on');$('#tabwarn').classList.remove('on');
+ upd();startT();fit();
+}
+const upd=()=>{const n=Object.keys(ans).length;$('#cnt').textContent=`${n} of ${Q.length} answered`;$('#bar').style.width=(n/Q.length*100)+'%'};
+$('#qs').addEventListener('change',e=>{if(done)return;const i=+e.target.name.slice(1);ans[i]=+e.target.value;upd();armed=false;$('#warn').classList.remove('on');$('#go').textContent='Check my answers'});
+$('#qs').addEventListener('click',e=>{const b=e.target.closest('.help');if(b)b.nextElementSibling.classList.toggle('on')});
+$('#allhelp').addEventListener('change',e=>document.body.classList.toggle('allhelp',e.target.checked));
+
+const pctTag=p=>p>=80?['Strong','t-ok','var(--ok)']:p>=60?['Review','t-mid','#e0a020']:['Revise first','t-bad','var(--bad)'];
+const DUCK=`<svg class="duck" viewBox="0 0 160 170" aria-label="A dancing duck"><g class="dk"><ellipse cx="82" cy="112" rx="52" ry="38" fill="#ffd23f" stroke="#c9961a" stroke-width="3"/><path d="M118 100 q26 -6 30 14 q-14 2 -26 -2" fill="#ffd23f" stroke="#c9961a" stroke-width="3"/><g class="wing"><path d="M62 106 q-30 -6 -34 22 q22 6 40 -6z" fill="#ffc21a" stroke="#c9961a" stroke-width="3"/></g><circle cx="78" cy="58" r="30" fill="#ffd23f" stroke="#c9961a" stroke-width="3"/><circle cx="86" cy="52" r="5" fill="#1b1f24"/><circle cx="88" cy="50" r="1.6" fill="#fff"/><path d="M104 60 q20 -2 24 6 q-10 8 -26 4z" fill="#ff8a1f" stroke="#c4441d" stroke-width="2.5"/><circle cx="72" cy="66" r="6" fill="#ff9e9e" opacity=".6"/><path d="M66 28 q6 -16 14 -4" fill="none" stroke="#c9961a" stroke-width="3" stroke-linecap="round"/></g><g class="ft"><path class="f1" d="M66 148 l-12 14 h26z" fill="#ff8a1f" stroke="#c4441d" stroke-width="2"/><path class="f2" d="M98 148 l-12 14 h26z" fill="#ff8a1f" stroke="#c4441d" stroke-width="2"/></g><g class="nt" fill="#0f5c6e"><text x="10" y="40" font-size="26">♪</text><text x="132" y="34" font-size="22">♫</text></g></svg>`;
+let txt='';
+function grade(timeUp){
+ done=true;const used=tTot?Math.min(tTot,Math.round((Date.now()-tStart)/1000)):0;stopT();
+ const ts={},ks={},wrong=[],words=new Map,missK=new Set,missTop={};let sc=0;
+ Q.forEach((q,i)=>{const ok=ans[i]===q.a,sk=cur==='mixed'?q.lec:q.s;ts[sk]=ts[sk]||{c:0,t:0};ts[sk].t++;if(ok){sc++;ts[sk].c++}
+  q.t.forEach(k=>{ks[k]=ks[k]||{c:0,t:0};ks[k].t++;if(ok)ks[k].c++;else missK.add(k)});
+  if(!ok){wrong.push(i);q.v.forEach(([e,a])=>words.set(e,a));(missTop[sk]=missTop[sk]||new Map).set(q.lec+q.s,{lec:q.lec,s:q.s})}
+  const el=$('#q'+i);el.classList.add('done');
+  el.querySelectorAll('label').forEach((lb,j)=>{lb.querySelector('input').disabled=true;if(j===q.a)lb.classList.add('right');else if(j===ans[i])lb.classList.add('wrong')});
+  const fb=el.querySelector('.fb');fb.className='fb '+(ok?'good':'no');
+  fb.innerHTML=ok?`<b>Correct.</b>${q.w}`:`<b>${ans[i]===undefined?'Not answered.':'Not correct.'} The answer is ${lab(q,q.a)}</b>${q.w} ${rvK(q)}`});
+ const n=Q.length,p=Math.round(sc/n*100),nm=$('#nm').value.trim(),na=n-Object.keys(ans).length;
+ const band=p>=90?['Excellent! <span class="ar">انت عجيب</span>','ما شاء الله عليك! كمّل على هالمستوى.',1]:p>=80?['Well done!','عفية عليك! شغل زين. شوف الأخطاء البسيطة تحت عشان ما تتكرر.',0]:p>=70?['Good job, but you can do better','زين، بس تقدر أحسن! راجع الأجزاء اللي تحت وجرّب مرة ثانية.',0]:['Keep going, you can do it','لا تشيل هم! ارجع للسلايدات اللي تحت وراجعها زين، وبعدين جرّب مرة ثانية.',0];
+ const R=$('#report');R.innerHTML='';
+ const H=(t,c,html)=>{const e=document.createElement(t);if(c)e.className=c;if(html!=null)e.innerHTML=html;R.appendChild(e);return e};
+ const s=H('div','score'+(band[2]?' wow':''));
+ s.innerHTML=`<div class="big">${p}%</div><div><h2>${nm?`<bdi>${nm.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')}</bdi>: `:''}${band[0]}</h2><p class="ar kw">${band[1]}</p><p>${$('#ttl').textContent} · ${sc} of ${n} correct${na?` · ${na} not answered`:''}</p>${tTot?`<p>${timeUp?'Time is up. Your answers were submitted automatically.':'Time used: '+fmt(used)+' of '+fmt(tTot)+'.'}</p>`:''}</div>${band[2]?DUCK:''}`;
+ H('p','note ar','تذكير: هذه أسئلة تدريبية فقط وليست أسئلة الامتحان.');
+ H('h3',0,cur==='mixed'?'Your score by lecture':'Your score by section');
+ Object.keys(SEC).forEach(k=>{const x=ts[k];if(!x)return;const q=Math.round(x.c/x.t*100),g=pctTag(q);let adv='';
+  if(cur==='mixed'){if(missTop[k])adv=`<p class="advice">${[...missTop[k].values()].map(m=>{const t=LEC[m.lec].T[m.s];return `<strong>${t.n}</strong><span class="ar rv">ارجع ${slAr(t.r)} بمحاضرة ${m.lec}.</span>`}).join('')}</p>`}
+  else if(q<80)adv=`<p class="advice"><span class="ar rv">${q<60?'هالجزء يبيله مراجعة زينة:':'قريب! بس راجعه مرة ثانية:'} ارجع ${slAr(SEC[k].r)} بمحاضرة ${cur}.</span><strong>Key points:</strong> ${SEC[k].k}</p>`;
+  H('div','row',`<span><b>${SEC[k].n}</b><span class="tag ${g[1]}">${g[0]}</span></span><span class="n">${x.c}/${x.t}</span><div class="trk"><i style="width:${q}%;background:${g[2]}"></i></div>${adv}`)});
+ H('h3',0,'Your score by question type');
+ Object.keys(K).forEach(k=>{const x=ks[k];if(!x)return;const q=Math.round(x.c/x.t*100),g=pctTag(q);
+  H('div','row',`<span><b>${K[k].n}</b><span class="tag ${g[1]}">${g[0]}</span></span><span class="n">${x.c}/${x.t}</span><div class="trk"><i style="width:${q}%;background:${g[2]}"></i></div>${x.c<x.t?`<p class="advice"><strong>Tip:</strong> ${K[k].tip}</p>`:''}`)});
+ H('h3',0,'English reading tips for you');
+ H('ul','tips',[...missK].filter(k=>ENG[k]).map(k=>`<li>${ENG[k]}</li>`).join('')+'<li>Read each question two times: first to find the topic, then to find the key words.</li><li>Watch the small words that change the meaning: <b>only, all, most, some, NOT, EXCEPT</b>. Words like “only” and “all” often make a statement False.</li><li>You do not need every word. Find the science words you know and build the meaning around them.</li><li>Use <b>Word help</b> under a question when a word is new, and write it in your notebook.</li>');
+ if(words.size){H('h3',0,'Words from the questions you missed');H('div','words',[...words].map(([e,a])=>`<div><span>${e}</span><span class="ar">${a}</span></div>`).join(''))}
+ if(wrong.length){H('h3',0,`Questions to review (${wrong.length})`);
+  wrong.forEach(i=>{const q=Q[i],y=ans[i];H('div','miss',`<p><b>Q${i+1}.</b> ${q.q}</p><p>Your answer: ${y===undefined?'not answered':lab(q,y)} · Correct: <b>${lab(q,q.a)}</b></p><p>${q.w}</p><p>${rvK(q)}</p>`)})}
+ H('div','acts','<button class="main" id="rv">Review my answers</button><button id="cp">Copy report for my teacher</button><button id="ag">Try again</button><span id="copied"></span>');
+ txt=`Microbiology 105 Practice Questions – ${$('#ttl').textContent}${nm?' – '+nm:''}\n(Practice only – not the exam questions)\nScore: ${sc}/${n} (${p}%)${tTot?`\nTime used: ${fmt(used)} of ${fmt(tTot)}`:''}\n\n${cur==='mixed'?'By lecture':'By section'}:\n`+Object.keys(SEC).filter(k=>ts[k]).map(k=>`- ${SEC[k].n}: ${ts[k].c}/${ts[k].t}`).join('\n')+`\n\nBy question type:\n`+Object.keys(K).filter(k=>ks[k]).map(k=>`- ${K[k].n}: ${ks[k].c}/${ks[k].t}`).join('\n')+`\n\nMissed questions: ${wrong.map(i=>`Q${i+1} (L${Q[i].lec}, ${Q[i].r})`).join(', ')||'none'}`;
+ R.classList.add('on');$('.foot').style.display='none';R.scrollIntoView({behavior:'smooth'});
+}
+$('#go').addEventListener('click',()=>{const left=Q.length-Object.keys(ans).length;
+ if(left&&!armed){armed=true;$('#warn').textContent=`You have ${left} unanswered question${left>1?'s':''}. Unanswered questions count as wrong. Press again to submit anyway.`;$('#warn').classList.add('on');$('#go').textContent='Submit anyway';return}
+ grade()});
+document.addEventListener('click',e=>{
+ if(e.target.id==='rv'){const w=document.querySelector('.fb.no');(w?w.closest('.q'):$('#qs')).scrollIntoView({behavior:'smooth'})}
+ if(e.target.id==='cp'){navigator.clipboard.writeText(txt).then(()=>$('#copied').textContent='Copied. Paste it in a message to your teacher.').catch(()=>$('#copied').textContent='Copy did not work in this browser.')}
+ if(e.target.id==='ag'){build(cur);window.scrollTo({top:0,behavior:'smooth'})}
+});
+$('.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;
+ if(c===cur&&c!=='mixed')return;
+ if(!done&&Object.keys(ans).length&&armedTab!==c){armedTab=c;$('#tabwarn').textContent=`Your answers will be cleared. Press “${b.textContent}” again to switch.`;$('#tabwarn').classList.add('on');return}
+ try{history.replaceState(null,'','#'+(c==='mixed'?'mixed':'L'+c))}catch(_){}
+ build(c)});
+$('#tm').addEventListener('change',()=>{if(!done)startT()});
+const ft=$('.foot'),mn=$('main');function fit(){mn.style.paddingBottom=(ft.offsetHeight+60)+'px'}
+const fro=new ResizeObserver(fit);fro.observe(ft);addEventListener('resize',fit);
+const fromHash=()=>{const h=location.hash.slice(1);if(h==='mixed')return 'mixed';const m=h.match(/^L(\d+)$/);return m&&LEC[m[1]]?m[1]:'10'};
+addEventListener('hashchange',()=>{const c=fromHash();if(c!==cur)build(c)});
+build(fromHash());
+
+}
+</script>
+</body>
+</html>
